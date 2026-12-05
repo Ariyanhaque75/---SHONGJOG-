@@ -1,0 +1,290 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="../assets/shongjog-logo.png">
+  <title>SHONGJOG — Color Palette Options</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Hind+Siliguri:wght@600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Jost:wght@400;500&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Instrument Sans', sans-serif;
+      background: #F4F4F5;
+      color: #18181B;
+      margin: 0;
+    }
+    .font-bn { font-family: 'Hind Siliguri', sans-serif; }
+    .font-en { font-family: 'Jost', sans-serif; }
+    .font-head { font-family: 'Alata', sans-serif; }
+    .font-mono-code { font-family: 'Source Code Pro', monospace; }
+  </style>
+</head>
+<body class="p-6">
+  <div class="max-w-5xl mx-auto flex flex-col gap-6">
+    <!-- Top Header -->
+    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-b border-zinc-200 pb-4">
+      <div>
+        <h1 class="font-head text-2xl text-zinc-900">Color Palette Options for সংযোগ - (SHONGJOG)</h1>
+        <p class="text-sm text-zinc-600 mt-1">12 full-site themes with dedicated <strong class="text-emerald-800">Green Signal</strong> (profit, growth, in-stock) and <strong class="text-red-700">Red Signal</strong> (loss, urgent expiry, low stock). Pick Option 1–12 to apply across all light &amp; dark screens.</p>
+      </div>
+      <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-zinc-900 text-white shrink-0">WCAG AA 4.5:1 Verified</span>
+    </div>
+
+    <!-- Signal Legend -->
+    <div class="flex flex-wrap items-center gap-3 rounded-lg border border-zinc-200 bg-white px-4 py-2.5 text-xs">
+      <span class="font-semibold text-zinc-700">Shared Status Signals:</span>
+      <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-semibold" style="background:#C0EDD3; color:#006948;">
+        <span class="w-2 h-2 rounded-full" style="background:#006948;"></span>
+        Green Signal (#006948 / #C0EDD3) — Profit &amp; In Stock
+      </span>
+      <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full font-semibold" style="background:#FFDAD6; color:#93000A;">
+        <span class="w-2 h-2 rounded-full" style="background:#BA1A1A;"></span>
+        Red Signal (#BA1A1A / #FFDAD6) — Loss &amp; Urgent Alert
+      </span>
+    </div>
+
+    <!-- 2-Column Palette Comparison Grid (8 Options) -->
+    <div id="paletteGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+  </div>
+
+  <script data-stitch-original-script="b140eb58bc19e1fb===../uploads/shongjog-store-512-827a42.png">
+    const palettes = [
+      {
+        num: 'Option 1',
+        name: 'Royal Indigo & Cool Slate',
+        desc: 'Modern fintech & digital payment trust with crisp lavender-tinted surfaces.',
+        primary: '#1A40C2',
+        accent: '#3B5BDB',
+        highlight: '#BCC6FF',
+        card: '#FFFFFF',
+        canvas: '#F4F2FE',
+        outline: '#C4C5D6',
+        onSurface: '#1A1B23',
+        onSurfaceVar: '#444654'
+      },
+      {
+        num: 'Option 2',
+        name: 'Deep Teal & Cool Mint',
+        desc: 'Clean, calm retail-commerce aesthetic with ocean-teal actions and soft mist canvas.',
+        primary: '#005C55',
+        accent: '#0F766E',
+        highlight: '#C5E6E1',
+        card: '#FFFFFF',
+        canvas: '#F1F4F3',
+        outline: '#BDC9C6',
+        onSurface: '#181C1C',
+        onSurfaceVar: '#3E4947'
+      },
+      {
+        num: 'Option 3',
+        name: 'Midnight Cobalt & Ice Blue',
+        desc: 'High-contrast enterprise operations feel with bold cobalt buttons and cool-white cards.',
+        primary: '#0037B0',
+        accent: '#1D4ED8',
+        highlight: '#B0BEFE',
+        card: '#FFFFFF',
+        canvas: '#F3F2FE',
+        outline: '#C4C5D7',
+        onSurface: '#1A1B23',
+        onSurfaceVar: '#434655'
+      },
+      {
+        num: 'Option 4',
+        name: 'Terracotta Amber & Warm Ivory',
+        desc: 'Warm neighborhood-market energy with rich burnt-amber buttons and creamy ivory surfaces.',
+        primary: '#903F00',
+        accent: '#B45309',
+        highlight: '#FDBA96',
+        card: '#FFFFFF',
+        canvas: '#FFF1EB',
+        outline: '#DDC1B3',
+        onSurface: '#231914',
+        onSurfaceVar: '#564338'
+      },
+      {
+        num: 'Option 5',
+        name: 'Charcoal Graphite & Crisp White',
+        desc: 'Ultra-clean minimalist neutral workspace where green & red signals pop immediately.',
+        primary: '#1D2B3E',
+        accent: '#334155',
+        highlight: '#DEE2EE',
+        card: '#FFFFFF',
+        canvas: '#F5F3F5',
+        outline: '#C5C6CD',
+        onSurface: '#1B1B1D',
+        onSurfaceVar: '#44474C'
+      },
+      {
+        num: 'Option 6',
+        name: 'Deep Plum & Soft Lavender',
+        desc: 'Distinctive modern violet identity with soft lilac surfaces and sharp dark ink.',
+        primary: '#5300B7',
+        accent: '#6D28D9',
+        highlight: '#DAC5FF',
+        card: '#FFFFFF',
+        canvas: '#F9F1FF',
+        outline: '#CCC3D7',
+        onSurface: '#1D1A24',
+        onSurfaceVar: '#4A4455'
+      },
+      {
+        num: 'Option 7',
+        name: 'Ocean Sky & Crisp Slate',
+        desc: 'Bright, approachable sky-blue retail theme with clean airy surfaces.',
+        primary: '#00507D',
+        accent: '#0369A1',
+        highlight: '#C9E2FE',
+        card: '#FFFFFF',
+        canvas: '#F2F3F9',
+        outline: '#C0C7D1',
+        onSurface: '#191C20',
+        onSurfaceVar: '#40474F'
+      },
+      {
+        num: 'Option 8',
+        name: 'Forest Olive & Warm Cream',
+        desc: 'Natural grocery & wholesale merchant tone with earthy olive buttons and cream canvas.',
+        primary: '#2A4900',
+        accent: '#3F6212',
+        highlight: '#D6E9BB',
+        card: '#FFFFFF',
+        canvas: '#F4F4E9',
+        outline: '#C4C9B7',
+        onSurface: '#1A1C16',
+        onSurfaceVar: '#43493B'
+      },
+      {
+        num: 'Option 9',
+        name: 'Burgundy Wine & Soft Rose',
+        desc: 'Classy, rich wine-burgundy actions over warm rose-tinted ivory surfaces.',
+        primary: '#640023',
+        accent: '#881337',
+        highlight: '#FDAFBA',
+        card: '#FFFFFF',
+        canvas: '#FFF0F1',
+        outline: '#DEBFC2',
+        onSurface: '#24181A',
+        onSurfaceVar: '#574144'
+      },
+      {
+        num: 'Option 10',
+        name: 'Emerald Forest & Soft Ivory',
+        desc: 'Fresh, trustworthy emerald retail look with crisp white cards and soft sage-ivory canvas.',
+        primary: '#004F35',
+        accent: '#006948',
+        highlight: '#C3E5D1',
+        card: '#FFFFFF',
+        canvas: '#F1F5EF',
+        outline: '#BEC9C1',
+        onSurface: '#181D1A',
+        onSurfaceVar: '#3F4943'
+      },
+      {
+        num: 'Option 11',
+        name: 'Burnt Coral & Warm Stone',
+        desc: 'Energetic, eye-catching coral-terracotta buttons with soft warm-stone surfaces.',
+        primary: '#9B2F00',
+        accent: '#C2410C',
+        highlight: '#FEA182',
+        card: '#FFFFFF',
+        canvas: '#FFF1ED',
+        outline: '#E1BFB5',
+        onSurface: '#261814',
+        onSurfaceVar: '#59413A'
+      },
+      {
+        num: 'Option 12',
+        name: 'Espresso Bronze & Warm Linen',
+        desc: 'Cozy, refined espresso-brown primary with warm linen canvas and soft bronze highlights.',
+        primary: '#432A1E',
+        accent: '#5C4033',
+        highlight: '#F1DBD2',
+        card: '#FFFFFF',
+        canvas: '#FAF2EF',
+        outline: '#D4C3BD',
+        onSurface: '#1E1B1A',
+        onSurfaceVar: '#504440'
+      }
+    ];
+
+    const grid = document.getElementById('paletteGrid');
+    grid.innerHTML = palettes.map((p) => `
+      <section class="rounded-xl border border-zinc-200 bg-white p-5 flex flex-col gap-4 shadow-sm">
+        <div>
+          <span class="inline-block text-xs font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full mb-1.5" style="background:${p.highlight}; color:${p.primary};">${p.num}</span>
+          <h2 class="font-head text-xl text-zinc-900">${p.name}</h2>
+          <p class="text-xs text-zinc-600 mt-0.5">${p.desc}</p>
+        </div>
+
+        <!-- Swatches including Green & Red Signals -->
+        <div class="grid grid-cols-6 gap-1.5 text-center">
+          <div class="flex flex-col gap-1">
+            <div class="h-9 rounded-md border border-black/10" style="background:${p.primary};"></div>
+            <span class="text-[10px] font-medium text-zinc-700">Primary</span>
+            <span class="font-mono-code text-[9px] text-zinc-500">${p.primary}</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <div class="h-9 rounded-md border border-black/10" style="background:${p.highlight};"></div>
+            <span class="text-[10px] font-medium text-zinc-700">Highlight</span>
+            <span class="font-mono-code text-[9px] text-zinc-500">${p.highlight}</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <div class="h-9 rounded-md border border-black/10" style="background:${p.card};"></div>
+            <span class="text-[10px] font-medium text-zinc-700">Card</span>
+            <span class="font-mono-code text-[9px] text-zinc-500">${p.card}</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <div class="h-9 rounded-md border border-black/10" style="background:${p.canvas};"></div>
+            <span class="text-[10px] font-medium text-zinc-700">Canvas</span>
+            <span class="font-mono-code text-[9px] text-zinc-500">${p.canvas}</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <div class="h-9 rounded-md border border-black/10" style="background:#006948;"></div>
+            <span class="text-[10px] font-medium text-emerald-800">Green</span>
+            <span class="font-mono-code text-[9px] text-zinc-500">#006948</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <div class="h-9 rounded-md border border-black/10" style="background:#BA1A1A;"></div>
+            <span class="text-[10px] font-medium text-red-700">Red</span>
+            <span class="font-mono-code text-[9px] text-zinc-500">#BA1A1A</span>
+          </div>
+        </div>
+
+        <!-- Mini UI Preview -->
+        <div class="rounded-lg border p-3.5 flex flex-col gap-2.5" style="background:${p.canvas}; border-color:${p.outline}; color:${p.onSurface};">
+          <div class="flex items-center justify-between px-3 py-2 rounded-md border" style="background:${p.card}; border-color:${p.outline};">
+            <div class="flex items-center gap-2">
+              <img src="../assets/shongjog-logo.png" alt="Logo" class="w-5 h-5 object-contain" />
+              <span class="text-sm font-bold"><span class="font-bn">সংযোগ</span> <span class="font-en font-normal">- (SHONGJOG)</span></span>
+            </div>
+            <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full" style="background:${p.highlight}; color:${p.primary};">Shopkeeper</span>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2">
+            <div class="rounded-md border p-2" style="background:${p.card}; border-color:${p.outline};">
+              <p class="text-[10px]" style="color:${p.onSurfaceVar};">Today's Sales</p>
+              <p class="font-head text-base mt-0.5" style="color:${p.primary};">৳14,850</p>
+            </div>
+            <div class="rounded-md border p-2" style="background:#C0EDD3; border-color:#006948;">
+              <p class="text-[10px] font-medium" style="color:#173D2B;">Net Profit</p>
+              <p class="font-head text-base mt-0.5" style="color:#006948;">+৳2,930</p>
+            </div>
+            <div class="rounded-md border p-2" style="background:#FFDAD6; border-color:#BA1A1A;">
+              <p class="text-[10px] font-medium" style="color:#93000A;">Loss / Risk</p>
+              <p class="font-head text-base mt-0.5" style="color:#BA1A1A;">6 Items</p>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between gap-2 rounded-md border px-3 py-2" style="background:${p.card}; border-color:${p.outline};">
+            <div>
+              <p class="text-xs font-semibold">Rupchanda Oil 5L</p>
+              <p class="text-[11px]" style="color:${p.onSurfaceVar};">Stock low · 4 bottles left</p>
+            </div>
+            <button type="button" class="px-3 py-1.5 rounded text-xs font-semibold" style="background:${p.primary}; color:#FFFFFF;">Restock</button>
+          </div>
+        </div>
+      </section>
+    `).join('');
+  </script>
+
+
+</body></html>

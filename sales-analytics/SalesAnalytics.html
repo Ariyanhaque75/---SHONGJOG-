@@ -1,0 +1,581 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="../assets/shongjog-logo.png">
+  <title>সংযোগ - (SHONGJOG) — Sales &amp; Profit Analytics</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emerald-brand': '#059669',
+        'warning': '#B44E1E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FCE8DD',
+        'on-warning-container': '#7C2D12',
+        'warm-accent': '#C25E28',
+        'light-primary': '#1D2B3E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#334155',
+        'light-on-primary-container': '#9EADC5',
+        'light-secondary': '#595F68',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DEE2EE',
+        'light-on-secondary-container': '#1D2B3E',
+        'light-tertiary': '#38270A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#503D1E',
+        'light-on-tertiary-container': '#C3A881',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F3F5',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DBD9DB',
+        'light-surface-bright': '#FBF9FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F5',
+        'light-surface-container': '#EFEDEF',
+        'light-surface-container-high': '#EAE7E9',
+        'light-surface-container-highest': '#E4E2E4',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#E1E2E9',
+        'light-on-surface-variant': '#44474C',
+        'light-outline': '#75777D',
+        'light-outline-variant': '#C5C6CD',
+        'light-inverse-surface': '#303032',
+        'light-inverse-on-surface': '#F2F0F2',
+        'light-inverse-primary': '#115E59',
+        'dark-primary': '#B9C7E0',
+        'dark-on-primary': '#233144',
+        'dark-primary-container': '#334155',
+        'dark-on-primary-container': '#9EADC5',
+        'dark-secondary': '#C2C6D1',
+        'dark-on-secondary': '#2C3139',
+        'dark-secondary-container': '#424750',
+        'dark-on-secondary-container': '#B0B5C0',
+        'dark-tertiary': '#DFC299',
+        'dark-on-tertiary': '#3F2D10',
+        'dark-tertiary-container': '#503D1E',
+        'dark-on-tertiary-container': '#C3A881',
+        'dark-error': '#E89B96',
+        'dark-on-error': '#3B1010',
+        'dark-error-container': '#5C2323',
+        'dark-on-error-container': '#F2C4C0',
+        'dark-background': '#131315',
+        'dark-on-background': '#E4E2E4',
+        'dark-surface': '#131315',
+        'dark-surface-dim': '#131315',
+        'dark-surface-bright': '#39393B',
+        'dark-surface-container-lowest': '#0E0E10',
+        'dark-surface-container-low': '#1B1B1D',
+        'dark-surface-container': '#1F1F21',
+        'dark-surface-container-high': '#2A2A2B',
+        'dark-surface-container-highest': '#343536',
+        'dark-on-surface': '#E4E2E4',
+        'dark-surface-variant': '#44474C',
+        'dark-on-surface-variant': '#C5C6CD',
+        'dark-outline': '#8E9197',
+        'dark-outline-variant': '#44474C',
+        'dark-inverse-surface': '#E4E2E4',
+        'dark-inverse-on-surface': '#303032',
+        'dark-inverse-primary': '#1E293B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+        'brand-bn': ['"Hind Siliguri"', '"Noto Sans Bengali"', 'sans-serif'],
+        'brand-en': ['"Jost"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Hind+Siliguri:wght@600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Jost:wght@400;500&amp;family=Noto+Sans+Bengali:wght@500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+      html, body { max-width: 100%; overflow-x: hidden; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen w-full overflow-x-hidden flex flex-col">
+
+    <!-- Contextual Top Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant shadow-sm">
+      <div class="w-full max-w-7xl mx-auto px-3 sm:px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-sm min-w-0">
+        <div class="flex items-center gap-gutter-md">
+          <a id="backToDashboardLink" href="../shopkeeper-dashboard/ShopkeeperDashboard.html" aria-label="Back to Dashboard" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </a>
+          <div class="flex flex-col">
+            <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Sales &amp; Profit Analytics</h1>
+            <span id="roleSubtitle" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm"><span class="font-brand-bn font-bold">সংযোগ</span> <span class="font-brand-en tracking-wide">- (SHONGJOG)</span> · Shopkeeper</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-page-margin pt-7 pb-8 md:pt-9 md:pb-10 min-w-0 flex flex-col gap-section">
+
+      <!-- Timeframe Selector Tabs: Daily, Monthly, 3M, 6M, 12M -->
+      <section aria-label="Sales timeframe" class="flex flex-col gap-gutter-md">
+        <div class="grid grid-cols-3 sm:grid-cols-5 gap-gutter-xs bg-light-surface border border-light-outline-variant rounded-md p-gutter-xs">
+          <button type="button" data-tf="daily" onclick="selectTimeframe(&#39;daily&#39;)" class="whitespace-nowrap min-h-10 px-gutter-sm py-gutter-xs rounded font-label text-label-md bg-light-primary text-light-on-primary transition-colors">Daily</button>
+          <button type="button" data-tf="monthly" onclick="selectTimeframe(&#39;monthly&#39;)" class="whitespace-nowrap min-h-10 px-gutter-sm py-gutter-xs rounded font-label text-label-md text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors">Monthly</button>
+          <button type="button" data-tf="3m" onclick="selectTimeframe(&#39;3m&#39;)" class="whitespace-nowrap min-h-10 px-gutter-sm py-gutter-xs rounded font-label text-label-md text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors">3 Months</button>
+          <button type="button" data-tf="6m" onclick="selectTimeframe(&#39;6m&#39;)" class="whitespace-nowrap min-h-10 px-gutter-sm py-gutter-xs rounded font-label text-label-md text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors">6 Months</button>
+          <button type="button" data-tf="12m" onclick="selectTimeframe(&#39;12m&#39;)" class="whitespace-nowrap min-h-10 px-gutter-sm py-gutter-xs rounded font-label text-label-md text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors">12 Months</button>
+        </div>
+
+        <!-- Summary KPI Cards -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-md items-stretch">
+          <article class="h-full bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-xs">
+            <span id="kpiSalesLabel" class="font-label text-label-md text-light-on-surface-variant">Today&#39;s Sales</span>
+            <span id="kpiSalesVal" class="font-headline text-headline-md text-light-primary tabular-nums">৳14,850</span>
+          </article>
+          <article class="h-full bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant">Stock &amp; Cost</span>
+            <span id="kpiCostVal" class="font-headline text-headline-md text-light-on-surface tabular-nums">৳11,920</span>
+          </article>
+          <article id="kpiProfitCard" class="h-full bg-light-secondary-container border border-light-primary rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-secondary-container">Net Profit / Loss</span>
+            <span id="kpiProfitVal" class="font-headline text-headline-md text-light-primary tabular-nums">+৳2,930</span>
+          </article>
+          <article class="h-full bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant">Margin</span>
+            <span id="kpiMarginVal" class="font-headline text-headline-md text-light-on-surface tabular-nums">19.7%</span>
+          </article>
+        </div>
+
+        <!-- Breakdown Chart Card -->
+        <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+            <h2 id="breakdownTitle" class="font-title text-title-md text-light-on-surface">Daily Sales Breakdown</h2>
+            <span id="breakdownSub" class="font-label text-label-sm text-light-on-surface-variant">Today · Live</span>
+          </div>
+          <div id="breakdownBars" class="flex flex-col gap-gutter-sm">
+            <!-- Rendered by JS -->
+          </div>
+        </article>
+      </section>
+
+      <!-- Month-to-Month Comparison & Profit/Loss -->
+      <section aria-labelledby="compare-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <h2 id="compare-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Compare Months (Profit &amp; Loss)</h2>
+          <span id="compareVerdictBadge" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md tabular-nums">
+            +10.4% Growth
+          </span>
+        </div>
+
+        <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="monthASelect" class="font-label text-label-md text-light-on-surface">Month A (Primary)</label>
+              <select id="monthASelect" onchange="renderComparison()" class="w-full min-h-11 px-gutter-md py-gutter-xs rounded bg-light-surface border border-light-outline-variant font-label text-label-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"></select>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="monthBSelect" class="font-label text-label-md text-light-on-surface">Month B (Compare With)</label>
+              <select id="monthBSelect" onchange="renderComparison()" class="w-full min-h-11 px-gutter-md py-gutter-xs rounded bg-light-surface border border-light-outline-variant font-label text-label-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"></select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+            <!-- Month A Box -->
+            <div class="h-full rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+              <span id="compALabel" class="font-label text-label-md text-light-on-surface-variant">December 2026</span>
+              <span id="compASales" class="font-headline text-title-lg text-light-on-surface tabular-nums">৳4,12,000</span>
+              <span id="compACost" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Cost: ৳3,34,000</span>
+              <span id="compAProfit" class="font-label text-label-md text-light-primary tabular-nums">Net Profit: +৳78,000</span>
+            </div>
+
+            <!-- Month B Box -->
+            <div class="h-full rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+              <span id="compBLabel" class="font-label text-label-md text-light-on-surface-variant">November 2026</span>
+              <span id="compBSales" class="font-headline text-title-lg text-light-on-surface tabular-nums">৳3,73,200</span>
+              <span id="compBCost" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Cost: ৳3,08,400</span>
+              <span id="compBProfit" class="font-label text-label-md text-light-primary tabular-nums">Net Profit: +৳64,800</span>
+            </div>
+
+            <!-- Comparison Difference -->
+            <div id="compDiffBox" class="h-full rounded bg-light-secondary-container border border-light-primary p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-secondary-container">Difference (A vs B)</span>
+              <span id="compDiffSales" class="font-headline text-title-lg text-light-primary tabular-nums">+৳38,800</span>
+              <span id="compDiffProfit" class="font-label text-label-md text-light-on-secondary-container tabular-nums">Profit Change: +৳13,200</span>
+              <span id="compDiffStatus" class="font-label text-label-sm text-light-primary">Higher profit than Month B</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Custom Profit & Loss Calculator -->
+      <section aria-labelledby="calc-heading" class="flex flex-col gap-gutter-md">
+        <h2 id="calc-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Profit &amp; Loss Calculator</h2>
+        <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="calcSales" class="font-label text-label-md text-light-on-surface">Total Sales (৳)</label>
+              <input id="calcSales" type="number" min="0" value="412000" oninput="calculateCustomPL()" class="w-full min-h-11 px-gutter-md py-gutter-xs rounded bg-light-surface border border-light-outline-variant font-mono text-mono-sm text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="calcPurchase" class="font-label text-label-md text-light-on-surface">Purchase / Stock Cost (৳)</label>
+              <input id="calcPurchase" type="number" min="0" value="318000" oninput="calculateCustomPL()" class="w-full min-h-11 px-gutter-md py-gutter-xs rounded bg-light-surface border border-light-outline-variant font-mono text-mono-sm text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="calcExpense" class="font-label text-label-md text-light-on-surface">Rent / Delivery / Other Cost (৳)</label>
+              <input id="calcExpense" type="number" min="0" value="16000" oninput="calculateCustomPL()" class="w-full min-h-11 px-gutter-md py-gutter-xs rounded bg-light-surface border border-light-outline-variant font-mono text-mono-sm text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </div>
+          <div id="calcResultBanner" class="rounded bg-light-secondary-container border border-light-primary p-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col">
+              <span id="calcResultLabel" class="font-label text-label-md text-light-on-secondary-container">Estimated Net Profit</span>
+              <span id="calcMarginLabel" class="font-label text-label-sm text-light-on-secondary-container tabular-nums">Profit Margin: 18.9%</span>
+            </div>
+            <span id="calcResultAmount" class="font-headline text-headline-md text-light-primary tabular-nums">+৳78,000</span>
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Footer (Website 3-column section + @2026, সংযোগ - (SHONGJOG) separated by a line) -->
+    <footer id="footer-contact" class="bg-light-surface border-t border-light-outline-variant mt-gutter-md">
+      <div class="grid grid-cols-1 md:grid-cols-3 max-w-7xl mx-auto px-page-margin pt-6 pb-4 gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs md:items-start md:text-left">
+          <span class="text-title-lg text-light-primary inline-flex items-baseline gap-1 whitespace-nowrap">
+            <span class="font-brand-bn font-bold">সংযোগ</span>
+            <span class="font-brand-en font-normal tracking-wide">- (SHONGJOG)</span>
+          </span>
+          <p class="text-body-md text-light-on-surface-variant text-pretty max-w-xs" data-design-text-token="body-md">Smart inventory, AI expiry alerts, and direct restock connecting Bangladesh&#39;s neighborhood mudi dokans with trusted distributors.</p>
+        </div>
+        <div class="flex flex-col md:items-center md:text-center">
+          <a id="footerPricingLink" href="../pricing-plans/PricingPlans.html" class="w-full max-w-xs rounded-md bg-light-secondary-container/60 border border-light-primary/40 hover:border-light-primary hover:bg-light-secondary-container px-gutter-md py-gutter-sm flex flex-col items-center text-center gap-1 transition-colors">
+            <span class="inline-flex items-center gap-gutter-xs font-title text-title-md text-light-primary" data-design-text-token="title-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">workspace_premium</span>
+              <span>Upgrade Your Plan</span>
+            </span>
+            <p class="text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">Unlock AI alerts, higher limits &amp; priority support.</p>
+            <span class="mt-1 inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded bg-light-primary text-light-on-primary font-label text-label-md">
+              <span data-design-text-token="label-md">Upgrade Now</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+        </div>
+        <div class="flex flex-col gap-1 md:items-end md:text-right">
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Contact Support</h3>
+          <a href="tel:+8801711000000" class="font-mono text-mono-sm text-light-on-surface-variant hover:text-light-primary tabular-nums" data-design-text-token="mono-sm">+880 1711-000000</a>
+          <a href="mailto:support@shongjog.com.bd" class="text-body-md text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-md">support@shongjog.com.bd</a>
+          <div class="flex items-center gap-gutter-sm pt-1 md:justify-end">
+            <a href="https://facebook.com/shongjog.bd" target="_blank" rel="noopener noreferrer" aria-label="SHONGJOG Facebook Page" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary hover:bg-light-secondary-container">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"></path></svg>
+            </a>
+            <a href="https://wa.me/8801711000000" target="_blank" rel="noopener noreferrer" aria-label="Message SHONGJOG on WhatsApp" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary hover:bg-light-secondary-container">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.08c-.24.68-1.42 1.3-1.96 1.38-.5.08-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.79 1.31 1.7 2.12 1.17 1.04 2.16 1.36 2.46 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.12.07.7-.17 1.38z"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="md:border-t md:border-light-outline-variant py-2 px-page-margin text-center">
+        <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">@2026, <span class="font-brand-bn font-bold">সংযোগ</span> <span class="font-brand-en font-normal tracking-wide">- (SHONGJOG)</span></p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const isDistributor = params.get('role') === 'distributor' || (params.get('role') !== 'shopkeeper' && (localStorage.getItem('shongjog_active_role') === 'distributor' || (document.referrer && document.referrer.includes('Distributor'))));
+    const scale = isDistributor ? 4.6 : 1;
+
+    const monthlyHistory = [
+      { id: 'dec26', label: 'December 2026', sales: Math.round(412000 * scale), cost: Math.round(334000 * scale) },
+      { id: 'nov26', label: 'November 2026', sales: Math.round(373200 * scale), cost: Math.round(308400 * scale) },
+      { id: 'oct26', label: 'October 2026', sales: Math.round(394500 * scale), cost: Math.round(321000 * scale) },
+      { id: 'sep26', label: 'September 2026', sales: Math.round(341000 * scale), cost: Math.round(298000 * scale) },
+      { id: 'aug26', label: 'August 2026', sales: Math.round(328000 * scale), cost: Math.round(335000 * scale) },
+      { id: 'jul26', label: 'July 2026', sales: Math.round(356000 * scale), cost: Math.round(295000 * scale) },
+      { id: 'jun26', label: 'June 2026', sales: Math.round(369000 * scale), cost: Math.round(301000 * scale) },
+      { id: 'may26', label: 'May 2026', sales: Math.round(382000 * scale), cost: Math.round(310000 * scale) },
+      { id: 'apr26', label: 'April 2026', sales: Math.round(348000 * scale), cost: Math.round(289000 * scale) },
+      { id: 'mar26', label: 'March 2026', sales: Math.round(398000 * scale), cost: Math.round(319000 * scale) },
+      { id: 'feb26', label: 'February 2026', sales: Math.round(315000 * scale), cost: Math.round(268000 * scale) },
+      { id: 'jan26', label: 'January 2026', sales: Math.round(362000 * scale), cost: Math.round(299000 * scale) }
+    ];
+
+    const timeframeData = {
+      daily: {
+        label: "Today's Sales",
+        sub: 'Today · Live',
+        title: 'Daily Sales Breakdown',
+        sales: isDistributor ? 68450 : 14850,
+        cost: isDistributor ? 54900 : 11920,
+        bars: [
+          { name: 'Morning (8 AM – 12 PM)', val: isDistributor ? 24200 : 5100 },
+          { name: 'Afternoon (12 PM – 4 PM)', val: isDistributor ? 21800 : 4250 },
+          { name: 'Evening (4 PM – 9 PM)', val: isDistributor ? 22450 : 5500 }
+        ]
+      },
+      monthly: {
+        label: 'This Month Sales',
+        sub: 'December 2026',
+        title: 'Weekly Breakdown (This Month)',
+        sales: monthlyHistory[0].sales,
+        cost: monthlyHistory[0].cost,
+        bars: [
+          { name: 'Week 1', val: Math.round(monthlyHistory[0].sales * 0.24) },
+          { name: 'Week 2', val: Math.round(monthlyHistory[0].sales * 0.26) },
+          { name: 'Week 3', val: Math.round(monthlyHistory[0].sales * 0.23) },
+          { name: 'Week 4', val: Math.round(monthlyHistory[0].sales * 0.27) }
+        ]
+      },
+      '3m': {
+        label: 'Last 3 Months Sales',
+        sub: 'Oct – Dec 2026',
+        title: 'Last 3 Months Breakdown',
+        sales: monthlyHistory.slice(0, 3).reduce((s, m) => s + m.sales, 0),
+        cost: monthlyHistory.slice(0, 3).reduce((s, m) => s + m.cost, 0),
+        bars: monthlyHistory.slice(0, 3).map((m) => ({ name: m.label, val: m.sales }))
+      },
+      '6m': {
+        label: 'Last 6 Months Sales',
+        sub: 'Jul – Dec 2026',
+        title: 'Last 6 Months Breakdown',
+        sales: monthlyHistory.slice(0, 6).reduce((s, m) => s + m.sales, 0),
+        cost: monthlyHistory.slice(0, 6).reduce((s, m) => s + m.cost, 0),
+        bars: monthlyHistory.slice(0, 6).map((m) => ({ name: m.label, val: m.sales }))
+      },
+      '12m': {
+        label: 'Last 12 Months Sales',
+        sub: 'Jan – Dec 2026',
+        title: 'Last 12 Months Breakdown',
+        sales: monthlyHistory.reduce((s, m) => s + m.sales, 0),
+        cost: monthlyHistory.reduce((s, m) => s + m.cost, 0),
+        bars: monthlyHistory.map((m) => ({ name: m.label, val: m.sales }))
+      }
+    };
+
+    function formatTk(n) {
+      const abs = Math.abs(Math.round(n)).toLocaleString();
+      return (n < 0 ? '-৳' : '৳') + abs;
+    }
+
+    function selectTimeframe(tf) {
+      document.querySelectorAll('[data-tf]').forEach((btn) => {
+        const active = btn.getAttribute('data-tf') === tf;
+        btn.classList.toggle('bg-light-primary', active);
+        btn.classList.toggle('text-light-on-primary', active);
+        btn.classList.toggle('text-light-on-surface-variant', !active);
+      });
+
+      const d = timeframeData[tf];
+      const profit = d.sales - d.cost;
+      const margin = d.sales > 0 ? ((profit / d.sales) * 100).toFixed(1) : '0.0';
+
+      document.getElementById('kpiSalesLabel').textContent = d.label;
+      document.getElementById('kpiSalesVal').textContent = formatTk(d.sales);
+      document.getElementById('kpiCostVal').textContent = formatTk(d.cost);
+      document.getElementById('kpiProfitVal').textContent = (profit >= 0 ? '+' : '') + formatTk(profit);
+      document.getElementById('kpiMarginVal').textContent = margin + '%';
+
+      const profitCard = document.getElementById('kpiProfitCard');
+      const profitVal = document.getElementById('kpiProfitVal');
+      if (profit >= 0) {
+        profitCard.className = 'h-full bg-light-secondary-container border border-light-primary rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-xs';
+        profitVal.className = 'font-headline text-headline-md text-light-primary tabular-nums';
+      } else {
+        profitCard.className = 'h-full bg-light-error-container border border-light-error rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-xs';
+        profitVal.className = 'font-headline text-headline-md text-light-error tabular-nums';
+      }
+
+      document.getElementById('breakdownTitle').textContent = d.title;
+      document.getElementById('breakdownSub').textContent = d.sub;
+
+      const maxVal = Math.max(...d.bars.map((b) => b.val), 1);
+      document.getElementById('breakdownBars').innerHTML = d.bars.map((b) => {
+        const pct = Math.max(8, Math.round((b.val / maxVal) * 100));
+        return `
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-md text-light-on-surface">${b.name}</span>
+              <span class="font-label text-label-md text-light-primary tabular-nums">${formatTk(b.val)}</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-light-surface-container overflow-hidden">
+              <div class="h-2.5 rounded-full bg-light-primary" style="width: ${pct}%"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderComparison() {
+      const aId = document.getElementById('monthASelect').value;
+      const bId = document.getElementById('monthBSelect').value;
+      const a = monthlyHistory.find((m) => m.id === aId) || monthlyHistory[0];
+      const b = monthlyHistory.find((m) => m.id === bId) || monthlyHistory[1];
+
+      const aProfit = a.sales - a.cost;
+      const bProfit = b.sales - b.cost;
+      const salesDiff = a.sales - b.sales;
+      const profitDiff = aProfit - bProfit;
+      const pct = b.sales > 0 ? ((salesDiff / b.sales) * 100).toFixed(1) : '0.0';
+
+      document.getElementById('compALabel').textContent = a.label;
+      document.getElementById('compASales').textContent = formatTk(a.sales);
+      document.getElementById('compACost').textContent = 'Cost: ' + formatTk(a.cost);
+      const aProfEl = document.getElementById('compAProfit');
+      aProfEl.textContent = (aProfit >= 0 ? 'Net Profit: +' : 'Net Loss: ') + formatTk(aProfit);
+      aProfEl.className = `font-label text-label-md tabular-nums ${aProfit >= 0 ? 'text-light-primary' : 'text-light-error'}`;
+
+      document.getElementById('compBLabel').textContent = b.label;
+      document.getElementById('compBSales').textContent = formatTk(b.sales);
+      document.getElementById('compBCost').textContent = 'Cost: ' + formatTk(b.cost);
+      const bProfEl = document.getElementById('compBProfit');
+      bProfEl.textContent = (bProfit >= 0 ? 'Net Profit: +' : 'Net Loss: ') + formatTk(bProfit);
+      bProfEl.className = `font-label text-label-md tabular-nums ${bProfit >= 0 ? 'text-light-primary' : 'text-light-error'}`;
+
+      document.getElementById('compDiffSales').textContent = (salesDiff >= 0 ? '+' : '') + formatTk(salesDiff);
+      document.getElementById('compDiffProfit').textContent = 'Profit Change: ' + (profitDiff >= 0 ? '+' : '') + formatTk(profitDiff);
+
+      const badge = document.getElementById('compareVerdictBadge');
+      const diffBox = document.getElementById('compDiffBox');
+      const diffSalesEl = document.getElementById('compDiffSales');
+      const diffStatusEl = document.getElementById('compDiffStatus');
+
+      if (profitDiff >= 0) {
+        badge.textContent = `${salesDiff >= 0 ? '+' : ''}${pct}% Sales · Profit Up`;
+        badge.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md tabular-nums';
+        diffBox.className = 'h-full rounded bg-light-secondary-container border border-light-primary p-gutter-md flex flex-col gap-gutter-xs';
+        diffSalesEl.className = 'font-headline text-title-lg text-light-primary tabular-nums';
+        diffStatusEl.textContent = 'Higher profit than Month B';
+        diffStatusEl.className = 'font-label text-label-sm text-light-primary';
+      } else {
+        badge.textContent = `${pct}% Sales · Profit Down`;
+        badge.className = 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-label-md tabular-nums';
+        diffBox.className = 'h-full rounded bg-light-error-container border border-light-error p-gutter-md flex flex-col gap-gutter-xs';
+        diffSalesEl.className = 'font-headline text-title-lg text-light-error tabular-nums';
+        diffStatusEl.textContent = 'Lower profit than Month B';
+        diffStatusEl.className = 'font-label text-label-sm text-light-error';
+      }
+    }
+
+    function calculateCustomPL() {
+      const sales = parseFloat(document.getElementById('calcSales').value) || 0;
+      const purchase = parseFloat(document.getElementById('calcPurchase').value) || 0;
+      const expense = parseFloat(document.getElementById('calcExpense').value) || 0;
+      const net = sales - (purchase + expense);
+      const margin = sales > 0 ? ((net / sales) * 100).toFixed(1) : '0.0';
+
+      const banner = document.getElementById('calcResultBanner');
+      const label = document.getElementById('calcResultLabel');
+      const marginEl = document.getElementById('calcMarginLabel');
+      const amtEl = document.getElementById('calcResultAmount');
+
+      if (net >= 0) {
+        banner.className = 'rounded bg-light-secondary-container border border-light-primary p-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm';
+        label.textContent = 'Estimated Net Profit';
+        label.className = 'font-label text-label-md text-light-on-secondary-container';
+        marginEl.textContent = `Profit Margin: ${margin}%`;
+        marginEl.className = 'font-label text-label-sm text-light-on-secondary-container tabular-nums';
+        amtEl.textContent = '+' + formatTk(net);
+        amtEl.className = 'font-headline text-headline-md text-light-primary tabular-nums';
+      } else {
+        banner.className = 'rounded bg-light-error-container border border-light-error p-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm';
+        label.textContent = 'Estimated Net Loss';
+        label.className = 'font-label text-label-md text-light-on-error-container';
+        marginEl.textContent = `Loss Margin: ${margin}%`;
+        marginEl.className = 'font-label text-label-sm text-light-on-error-container tabular-nums';
+        amtEl.textContent = formatTk(net);
+        amtEl.className = 'font-headline text-headline-md text-light-error tabular-nums';
+      }
+    }
+
+    if (isDistributor) {
+      document.getElementById('backToDashboardLink').href = '../distributor-dashboard/DistributorDashboard.html';
+      document.getElementById('footerPricingLink').href = '../pricing-plans/DistributorPricingPlans.html';
+      document.getElementById('roleSubtitle').innerHTML = '<span class="font-brand-bn font-bold">সংযোগ</span> <span class="font-brand-en tracking-wide">- (SHONGJOG)</span> · Distributor';
+      document.getElementById('calcSales').value = monthlyHistory[0].sales;
+      document.getElementById('calcPurchase').value = Math.round(monthlyHistory[0].cost * 0.92);
+      document.getElementById('calcExpense').value = Math.round(monthlyHistory[0].cost * 0.08);
+    }
+
+    const optsHtml = monthlyHistory.map((m) => `<option value="${m.id}">${m.label}</option>`).join('');
+    document.getElementById('monthASelect').innerHTML = optsHtml;
+    document.getElementById('monthBSelect').innerHTML = optsHtml;
+    document.getElementById('monthASelect').value = 'dec26';
+    document.getElementById('monthBSelect').value = 'nov26';
+
+    selectTimeframe('daily');
+    renderComparison();
+    calculateCustomPL();
+  </script>
+
+
+</body></html>

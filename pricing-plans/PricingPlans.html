@@ -1,0 +1,705 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="../assets/shongjog-logo.png">
+  <title>সংযোগ - (SHONGJOG) — Plans &amp; Pricing</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emerald-brand': '#059669',
+        'warning': '#B44E1E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FCE8DD',
+        'on-warning-container': '#7C2D12',
+        'warm-accent': '#C25E28',
+        'light-primary': '#1D2B3E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#334155',
+        'light-on-primary-container': '#9EADC5',
+        'light-secondary': '#595F68',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DEE2EE',
+        'light-on-secondary-container': '#1D2B3E',
+        'light-tertiary': '#38270A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#503D1E',
+        'light-on-tertiary-container': '#C3A881',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F3F5',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DBD9DB',
+        'light-surface-bright': '#FBF9FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F5',
+        'light-surface-container': '#EFEDEF',
+        'light-surface-container-high': '#EAE7E9',
+        'light-surface-container-highest': '#E4E2E4',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#E1E2E9',
+        'light-on-surface-variant': '#44474C',
+        'light-outline': '#75777D',
+        'light-outline-variant': '#C5C6CD',
+        'light-inverse-surface': '#303032',
+        'light-inverse-on-surface': '#F2F0F2',
+        'light-inverse-primary': '#115E59',
+        'dark-primary': '#B9C7E0',
+        'dark-on-primary': '#233144',
+        'dark-primary-container': '#334155',
+        'dark-on-primary-container': '#9EADC5',
+        'dark-secondary': '#C2C6D1',
+        'dark-on-secondary': '#2C3139',
+        'dark-secondary-container': '#424750',
+        'dark-on-secondary-container': '#B0B5C0',
+        'dark-tertiary': '#DFC299',
+        'dark-on-tertiary': '#3F2D10',
+        'dark-tertiary-container': '#503D1E',
+        'dark-on-tertiary-container': '#C3A881',
+        'dark-error': '#E89B96',
+        'dark-on-error': '#3B1010',
+        'dark-error-container': '#5C2323',
+        'dark-on-error-container': '#F2C4C0',
+        'dark-background': '#131315',
+        'dark-on-background': '#E4E2E4',
+        'dark-surface': '#131315',
+        'dark-surface-dim': '#131315',
+        'dark-surface-bright': '#39393B',
+        'dark-surface-container-lowest': '#0E0E10',
+        'dark-surface-container-low': '#1B1B1D',
+        'dark-surface-container': '#1F1F21',
+        'dark-surface-container-high': '#2A2A2B',
+        'dark-surface-container-highest': '#343536',
+        'dark-on-surface': '#E4E2E4',
+        'dark-surface-variant': '#44474C',
+        'dark-on-surface-variant': '#C5C6CD',
+        'dark-outline': '#8E9197',
+        'dark-outline-variant': '#44474C',
+        'dark-inverse-surface': '#E4E2E4',
+        'dark-inverse-on-surface': '#303032',
+        'dark-inverse-primary': '#1E293B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+        'brand-bn': ['"Hind Siliguri"', '"Noto Sans Bengali"', 'sans-serif'],
+        'brand-en': ['"Jost"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Hind+Siliguri:wght@600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Jost:wght@400;500&amp;family=Noto+Sans+Bengali:wght@500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+      html, body { max-width: 100%; overflow-x: hidden; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen w-full overflow-x-hidden flex flex-col">
+
+    <!-- Contextual Top Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant shadow-sm">
+      <div class="w-full max-w-7xl mx-auto px-3 sm:px-page-margin py-2 flex flex-wrap items-center justify-between gap-gutter-sm min-w-0">
+        <div class="flex items-center gap-gutter-md">
+          <a id="backToDashboardLink" href="../shopkeeper-dashboard/ShopkeeperDashboard.html" aria-label="Back to Dashboard" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </a>
+          <div class="flex flex-col">
+            <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Plans &amp; Pricing</h1>
+            <span id="pricingRoleSubtitle" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm"><span class="font-brand-bn font-bold">সংযোগ</span> <span class="font-brand-en tracking-wide">- (SHONGJOG)</span> · Monthly Plans</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-page-margin pt-7 pb-8 md:pt-9 md:pb-10 min-w-0 flex flex-col gap-gutter-lg">
+
+      <!-- Role-Specific Pricing Header -->
+      <div class="flex flex-col gap-0.5">
+        <h2 id="pricingSectionTitle" class="font-headline text-headline-md text-light-on-surface">Choose Your Monthly Plan</h2>
+        <p id="pricingSectionDesc" class="text-body-md text-light-on-surface-variant">Select a monthly plan that fits your business needs.</p>
+      </div>
+
+      <!-- SHOPKEEPER PLANS (3 Cards: Free, 750 tk, 1200 tk) -->
+      <div id="plans-shopkeeper" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Basic (Free) -->
+        <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Basic</h2>
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Free Tier</span>
+              </div>
+              <div class="flex items-baseline gap-gutter-xs">
+                <span class="font-headline text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">৳0</span>
+                <span class="text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">/ month</span>
+              </div>
+            </header>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Add up to 100 products</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Add up to 5 distributors</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Daily sales log &amp; basic stock tracking</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Basic expiry &amp; low-stock reminders</span></li>
+            </ul>
+          </div>
+          <footer class="pt-gutter-xs">
+            <button type="button" data-plan-btn="Basic" disabled class="w-full min-h-11 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-lg border border-light-outline-variant cursor-default">
+              <span data-design-text-token="label-lg">Current Plan</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Pro (৳750) -->
+        <article class="bg-light-surface border-2 border-light-primary rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Pro</h2>
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md shrink-0" data-design-text-token="label-md">Most Popular</span>
+              </div>
+              <div class="flex items-baseline gap-gutter-xs">
+                <span class="font-headline text-display-lg-mobile text-light-primary tabular-nums" data-design-text-token="display-lg-mobile">৳750</span>
+                <span class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/ month</span>
+              </div>
+            </header>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">Add up to 500 items</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">Add up to 10 distributors</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface" data-design-text-token="body-md">AI Expiry Risk Alerts &amp; 1-Tap Restock</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface" data-design-text-token="body-md">Monthly sales &amp; profit analytics</span></li>
+            </ul>
+          </div>
+          <footer class="pt-gutter-xs">
+            <button type="button" data-plan-btn="Pro" onclick="openPaymentModal(&#39;Pro&#39;, 750)" class="w-full min-h-11 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+              <span data-design-text-token="label-lg">Upgrade via bKash / Nagad / Bank</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Max (৳1,200) -->
+        <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Max</h2>
+              <div class="flex items-baseline gap-gutter-xs">
+                <span class="font-headline text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">৳1,200</span>
+                <span class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/ month</span>
+              </div>
+            </header>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Add up to 2,000 items</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Add up to 30 distributors</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">AI Demand Forecast &amp; priority support</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Exportable invoices &amp; multi-device sync</span></li>
+            </ul>
+          </div>
+          <footer class="pt-gutter-xs">
+            <button type="button" data-plan-btn="Max" onclick="openPaymentModal(&#39;Max&#39;, 1200)" class="w-full min-h-11 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg border border-light-outline-variant hover:bg-light-surface-variant">
+              <span data-design-text-token="label-lg">Upgrade to Max</span>
+            </button>
+          </footer>
+        </article>
+      </div>
+
+      <!-- DISTRIBUTOR PLANS (3 Cards: Free, 1000 tk, 2000 tk) -->
+      <div id="plans-distributor" class="hidden grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Basic (Free) -->
+        <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Basic</h2>
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Free Tier</span>
+              </div>
+              <div class="flex items-baseline gap-gutter-xs">
+                <span class="font-headline text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">৳0</span>
+                <span class="text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">/ month</span>
+              </div>
+            </header>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Add up to 50 stores</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Add up to 500 products</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Incoming shop order queue &amp; tracking</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Basic low-stock threshold alerts</span></li>
+            </ul>
+          </div>
+          <footer class="pt-gutter-xs">
+            <button type="button" data-plan-btn="Basic" disabled class="w-full min-h-11 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-lg border border-light-outline-variant cursor-default">
+              <span data-design-text-token="label-lg">Current Plan</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Pro (৳1,000) -->
+        <article class="bg-light-surface border-2 border-light-primary rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Pro</h2>
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md shrink-0" data-design-text-token="label-md">Most Popular</span>
+              </div>
+              <div class="flex items-baseline gap-gutter-xs">
+                <span class="font-headline text-display-lg-mobile text-light-primary tabular-nums" data-design-text-token="display-lg-mobile">৳1,000</span>
+                <span class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/ month</span>
+              </div>
+            </header>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">Add up to 150 stores</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">Add up to 1,200 products</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface" data-design-text-token="body-md">Area-wise AI demand analytics</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface" data-design-text-token="body-md">Priority dispatch &amp; company restock cart</span></li>
+            </ul>
+          </div>
+          <footer class="pt-gutter-xs">
+            <button type="button" data-plan-btn="Pro" onclick="openPaymentModal(&#39;Pro&#39;, 1000)" class="w-full min-h-11 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+              <span data-design-text-token="label-lg">Upgrade via bKash / Nagad / Bank</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Max (৳2,000) -->
+        <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Max</h2>
+              <div class="flex items-baseline gap-gutter-xs">
+                <span class="font-headline text-display-lg-mobile text-light-on-surface tabular-nums" data-design-text-token="display-lg-mobile">৳2,000</span>
+                <span class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/ month</span>
+              </div>
+            </header>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Add up to 500 stores</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Add up to 2,000 products</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Priority route planning &amp; 14-day trial</span></li>
+              <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0 mt-0.5" aria-hidden="true">check_circle</span><span class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Printable bulk orders &amp; full profit analytics</span></li>
+            </ul>
+          </div>
+          <footer class="pt-gutter-xs">
+            <button type="button" data-plan-btn="Max" onclick="openPaymentModal(&#39;Max&#39;, 2000)" class="w-full min-h-11 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg border border-light-outline-variant hover:bg-light-surface-variant">
+              <span data-design-text-token="label-lg">Upgrade to Max</span>
+            </button>
+          </footer>
+        </article>
+      </div>
+
+      <!-- Trust Strip -->
+      <footer class="flex items-center justify-center gap-gutter-sm py-gutter-md px-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant">
+        <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">verified_user</span>
+        <p class="font-label text-label-md text-light-on-surface-variant text-center" data-design-text-token="label-md">
+          Pay easily with bKash, Nagad, Rocket, Mobile Banking, or Bank Card
+        </p>
+      </footer>
+
+    </main>
+
+    <!-- Footer (Website 3-column section + @2026, SHONGJOG.app separated by a line) -->
+    <footer id="footer-contact" class="bg-light-surface border-t border-light-outline-variant mt-gutter-md">
+      <div class="grid grid-cols-1 md:grid-cols-3 max-w-7xl mx-auto px-page-margin pt-6 pb-4 gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs md:items-start md:text-left">
+          <span class="text-title-lg text-light-primary inline-flex items-baseline gap-1 whitespace-nowrap">
+            <span class="font-brand-bn font-bold">সংযোগ</span>
+            <span class="font-brand-en font-normal tracking-wide">- (SHONGJOG)</span>
+          </span>
+          <p class="text-body-md text-light-on-surface-variant text-pretty max-w-xs" data-design-text-token="body-md">Smart inventory, AI expiry alerts, and direct restock connecting Bangladesh&#39;s neighborhood mudi dokans with trusted distributors.</p>
+        </div>
+        <div class="flex flex-col md:items-center md:text-center">
+          <a id="footerUpgradeLink" href="../pricing-plans/PricingPlans.html" class="w-full max-w-xs rounded-md bg-light-secondary-container/60 border border-light-primary/40 hover:border-light-primary hover:bg-light-secondary-container px-gutter-md py-gutter-sm flex flex-col items-center text-center gap-1 transition-colors">
+            <span class="inline-flex items-center gap-gutter-xs font-title text-title-md text-light-primary" data-design-text-token="title-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">workspace_premium</span>
+              <span>Upgrade Your Plan</span>
+            </span>
+            <p class="text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">Compare Free, Pro, and Max plans above.</p>
+            <span class="mt-1 inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded bg-light-primary text-light-on-primary font-label text-label-md">
+              <span data-design-text-token="label-md">Upgrade Now</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span>
+            </span>
+          </a>
+        </div>
+        <div class="flex flex-col gap-1 md:items-end md:text-right">
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Contact Support</h3>
+          <a href="tel:+8801711000000" class="font-mono text-mono-sm text-light-on-surface-variant hover:text-light-primary tabular-nums" data-design-text-token="mono-sm">+880 1711-000000</a>
+          <a href="mailto:support@shongjog.com.bd" class="text-body-md text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-md">support@shongjog.com.bd</a>
+          <div class="flex items-center gap-gutter-sm pt-1 md:justify-end">
+            <a href="https://facebook.com/shongjog.bd" target="_blank" rel="noopener noreferrer" aria-label="SHONGJOG Facebook Page" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary hover:bg-light-secondary-container">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"></path></svg>
+            </a>
+            <a href="https://wa.me/8801711000000" target="_blank" rel="noopener noreferrer" aria-label="Message SHONGJOG on WhatsApp" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary hover:bg-light-secondary-container">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.08c-.24.68-1.42 1.3-1.96 1.38-.5.08-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.79 1.31 1.7 2.12 1.17 1.04 2.16 1.36 2.46 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.12.07.7-.17 1.38z"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="md:border-t md:border-light-outline-variant py-2 px-page-margin text-center">
+        <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">@2026, <span class="font-brand-bn font-bold">সংযোগ</span> <span class="font-brand-en font-normal tracking-wide">- (SHONGJOG)</span></p>
+      </div>
+    </footer>
+
+    <!-- Payment Popup Window -->
+    <div id="paymentModal" role="dialog" aria-modal="true" aria-labelledby="paymentModalTitle" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-page-margin">
+      <div class="bg-light-surface border border-light-outline-variant rounded-lg shadow-xl max-w-lg w-full p-gutter-lg flex flex-col gap-gutter-md">
+        <!-- Modal Header -->
+        <div class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+          <div class="flex flex-col">
+            <h2 id="paymentModalTitle" class="font-headline text-headline-md text-light-on-surface">Complete Payment</h2>
+            <p id="paymentPlanSubtitle" class="font-label text-label-md text-light-primary tabular-nums">Shopkeeper Pro · ৳750 / month</p>
+          </div>
+          <button type="button" onclick="closePaymentModal()" aria-label="Close payment window" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- STEP 0: Choose Individual Payment System (3 Sections) -->
+        <div id="payStepMethods" class="flex flex-col gap-gutter-md">
+          <!-- Section 1: Digital Payments -->
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant uppercase tracking-wide">Digital Payments</span>
+            <div class="grid grid-cols-3 gap-gutter-sm">
+              <button type="button" onclick="selectPaymentSystem(&#39;Digital Payment&#39;, &#39;bKash&#39;, &#39;digital&#39;)" class="p-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary hover:bg-light-secondary-container flex flex-col items-center gap-gutter-xs transition-colors">
+                <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">account_balance_wallet</span>
+                <span class="font-label text-label-md text-light-on-surface">bKash</span>
+              </button>
+              <button type="button" onclick="selectPaymentSystem(&#39;Digital Payment&#39;, &#39;Nagad&#39;, &#39;digital&#39;)" class="p-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary hover:bg-light-secondary-container flex flex-col items-center gap-gutter-xs transition-colors">
+                <span class="material-symbols-outlined text-[22px] text-warm-accent" aria-hidden="true">payments</span>
+                <span class="font-label text-label-md text-light-on-surface">Nagad</span>
+              </button>
+              <button type="button" onclick="selectPaymentSystem(&#39;Digital Payment&#39;, &#39;Rocket&#39;, &#39;digital&#39;)" class="p-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary hover:bg-light-secondary-container flex flex-col items-center gap-gutter-xs transition-colors">
+                <span class="material-symbols-outlined text-[22px] text-light-secondary" aria-hidden="true">rocket_launch</span>
+                <span class="font-label text-label-md text-light-on-surface">Rocket</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Section 2: Mobile Banking -->
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant uppercase tracking-wide">Mobile Banking</span>
+            <div class="grid grid-cols-3 gap-gutter-sm">
+              <button type="button" onclick="selectPaymentSystem(&#39;Mobile Banking&#39;, &#39;Upay&#39;, &#39;mobile-banking&#39;)" class="p-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary hover:bg-light-secondary-container flex flex-col items-center gap-gutter-xs transition-colors">
+                <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">smartphone</span>
+                <span class="font-label text-label-md text-light-on-surface">Upay</span>
+              </button>
+              <button type="button" onclick="selectPaymentSystem(&#39;Mobile Banking&#39;, &#39;CellFin&#39;, &#39;mobile-banking&#39;)" class="p-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary hover:bg-light-secondary-container flex flex-col items-center gap-gutter-xs transition-colors">
+                <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">phonelink_ring</span>
+                <span class="font-label text-label-md text-light-on-surface">CellFin</span>
+              </button>
+              <button type="button" onclick="selectPaymentSystem(&#39;Mobile Banking&#39;, &#39;NexusPay&#39;, &#39;mobile-banking&#39;)" class="p-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary hover:bg-light-secondary-container flex flex-col items-center gap-gutter-xs transition-colors">
+                <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">qr_code_2</span>
+                <span class="font-label text-label-md text-light-on-surface">NexusPay</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Section 3: Bank -->
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant uppercase tracking-wide">Bank</span>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <button type="button" onclick="selectPaymentSystem(&#39;Bank&#39;, &#39;Visa / Mastercard&#39;, &#39;bank&#39;)" class="p-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary hover:bg-light-secondary-container flex items-center justify-center gap-gutter-xs transition-colors">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">credit_card</span>
+                <span class="font-label text-label-md text-light-on-surface">Visa / Mastercard</span>
+              </button>
+              <button type="button" onclick="selectPaymentSystem(&#39;Bank&#39;, &#39;Local Bank Card&#39;, &#39;bank&#39;)" class="p-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary hover:bg-light-secondary-container flex items-center justify-center gap-gutter-xs transition-colors">
+                <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">account_balance</span>
+                <span class="font-label text-label-md text-light-on-surface">Local Bank Card</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 1 (Digital & Mobile Banking): Enter Number -->
+        <form id="payStepNumber" onsubmit="submitDigitalNumber(event)" class="hidden flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <span id="digitalMethodBadge" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Digital Payment · bKash</span>
+            <button type="button" onclick="backToMethods()" class="font-label text-label-md text-light-primary hover:underline">Change</button>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="payPhoneInput" class="font-label text-label-md text-light-on-surface">Account / Mobile Number</label>
+            <input id="payPhoneInput" type="tel" required placeholder="+880 17XX-XXXXXX" value="+880 1712-345678" class="w-full min-h-11 px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant font-mono text-mono-sm text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+          <button type="submit" class="w-full min-h-11 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">Send OTP</button>
+        </form>
+
+        <!-- STEP 2 (Digital & Mobile Banking): Enter OTP -->
+        <form id="payStepOtp" onsubmit="submitDigitalOtp(event)" class="hidden flex-col gap-gutter-md">
+          <p id="otpSentInfo" class="text-body-md text-light-on-surface-variant">Enter the verification OTP sent to your number.</p>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="payOtpInput" class="font-label text-label-md text-light-on-surface">Verification OTP</label>
+            <input id="payOtpInput" type="text" inputmode="numeric" required placeholder="4829" value="4829" class="w-full min-h-11 px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant font-mono text-mono-sm text-light-on-surface tracking-widest tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+          <button type="submit" class="w-full min-h-11 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">Verify OTP</button>
+        </form>
+
+        <!-- STEP 3 (Digital & Mobile Banking): Enter Amount & PIN -->
+        <form id="payStepPin" onsubmit="submitDigitalPin(event)" class="hidden flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="payAmountInput" class="font-label text-label-md text-light-on-surface">Amount (৳)</label>
+            <input id="payAmountInput" type="number" required class="w-full min-h-11 px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant font-mono text-mono-sm text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="payPinInput" class="font-label text-label-md text-light-on-surface">Account PIN</label>
+            <input id="payPinInput" type="password" inputmode="numeric" required placeholder="•••••" value="12345" class="w-full min-h-11 px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant font-mono text-mono-sm text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+          <button type="submit" class="w-full min-h-11 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">Confirm Transaction</button>
+        </form>
+
+        <!-- BANK FLOW: Card Number, CVV, Expiry Date, Amount, PIN -->
+        <form id="payStepBank" onsubmit="submitBankPayment(event)" class="hidden flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <span id="bankMethodBadge" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Bank · Visa / Mastercard</span>
+            <button type="button" onclick="backToMethods()" class="font-label text-label-md text-light-primary hover:underline">Change</button>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="bankCardNumber" class="font-label text-label-md text-light-on-surface">Card Number</label>
+            <input id="bankCardNumber" type="text" inputmode="numeric" required placeholder="4532 8910 2345 6789" value="4532 8910 2345 6789" class="w-full min-h-11 px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant font-mono text-mono-sm text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="bankExpiry" class="font-label text-label-md text-light-on-surface">Expiry Date</label>
+              <input id="bankExpiry" type="text" required placeholder="MM/YY" value="09/28" class="w-full min-h-11 px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant font-mono text-mono-sm text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="bankCvv" class="font-label text-label-md text-light-on-surface">CVV</label>
+              <input id="bankCvv" type="password" inputmode="numeric" maxlength="4" required placeholder="•••" value="345" class="w-full min-h-11 px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant font-mono text-mono-sm text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="bankAmount" class="font-label text-label-md text-light-on-surface">Amount (৳)</label>
+              <input id="bankAmount" type="number" required class="w-full min-h-11 px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant font-mono text-mono-sm text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="bankPin" class="font-label text-label-md text-light-on-surface">Card PIN</label>
+              <input id="bankPin" type="password" inputmode="numeric" required placeholder="••••" value="4321" class="w-full min-h-11 px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant font-mono text-mono-sm text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </div>
+          <button type="submit" class="w-full min-h-11 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">Confirm Bank Payment</button>
+        </form>
+
+        <!-- TRANSACTION CONFIRMATION RECEIPT -->
+        <div id="payStepReceipt" class="hidden flex-col gap-gutter-md">
+          <div class="flex flex-col items-center text-center gap-gutter-xs py-gutter-sm">
+            <div class="w-12 h-12 rounded-full bg-light-secondary-container text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[28px]" aria-hidden="true">check_circle</span>
+            </div>
+            <h3 class="font-headline text-headline-md text-light-on-surface">Transaction Confirmed</h3>
+            <p class="text-body-md text-light-on-surface-variant">Your SHONGJOG subscription is now active.</p>
+          </div>
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs text-body-md">
+            <div class="flex justify-between gap-gutter-sm"><span class="text-light-on-surface-variant">Transaction ID</span><span id="rcptTxnId" class="font-mono text-mono-sm text-light-on-surface tabular-nums">TXN-SHG-849201</span></div>
+            <div class="flex justify-between gap-gutter-sm"><span class="text-light-on-surface-variant">Payment System</span><span id="rcptMethod" class="font-label text-label-md text-light-on-surface">Digital Payment · bKash</span></div>
+            <div class="flex justify-between gap-gutter-sm"><span class="text-light-on-surface-variant">Account / Card</span><span id="rcptAccount" class="font-mono text-mono-sm text-light-on-surface tabular-nums">+880 1712-345678</span></div>
+            <div class="flex justify-between gap-gutter-sm"><span class="text-light-on-surface-variant">Plan</span><span id="rcptPlan" class="font-label text-label-md text-light-on-surface">Shopkeeper Pro</span></div>
+            <div class="flex justify-between gap-gutter-sm"><span class="text-light-on-surface-variant">Amount Paid</span><span id="rcptAmount" class="font-headline text-title-md text-light-primary tabular-nums">৳750</span></div>
+            <div class="flex justify-between gap-gutter-sm"><span class="text-light-on-surface-variant">Status</span><span class="font-label text-label-md text-light-primary">Confirmed</span></div>
+          </div>
+          <button type="button" onclick="closePaymentModal()" class="w-full min-h-11 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">Done</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Action Toast -->
+    <div id="actionToast" role="status" aria-live="polite" class="hidden fixed bottom-gutter-lg left-1/2 -translate-x-1/2 z-40 bg-light-inverse-surface text-light-inverse-on-surface px-gutter-lg py-gutter-sm rounded-full shadow-md flex items-center gap-gutter-sm max-w-xs w-max">
+      <span class="material-symbols-outlined text-[18px] text-light-inverse-primary shrink-0" aria-hidden="true">check_circle</span>
+      <span id="actionToastText" class="text-label-md font-label" data-design-text-token="label-md">Updated</span>
+    </div>
+
+  </div>
+
+  <script>
+    function switchPricingTab(role) {
+      const shopPanel = document.getElementById('plans-shopkeeper');
+      const distPanel = document.getElementById('plans-distributor');
+      const subtitle = document.getElementById('pricingRoleSubtitle');
+
+      const isShop = role === 'shopkeeper';
+      shopPanel.classList.toggle('hidden', !isShop);
+      shopPanel.classList.toggle('grid', isShop);
+      distPanel.classList.toggle('hidden', isShop);
+      distPanel.classList.toggle('grid', !isShop);
+      if (subtitle) {
+        subtitle.textContent = 'সংযোগ - (SHONGJOG) · Monthly Plans';
+      }
+      const titleEl = document.getElementById('pricingSectionTitle');
+      const descEl = document.getElementById('pricingSectionDesc');
+      if (titleEl) titleEl.textContent = 'Choose Your Monthly Plan';
+      if (descEl) {
+        descEl.textContent = 'Select a monthly plan that fits your business needs.';
+      }
+      const footerUpgrade = document.getElementById('footerUpgradeLink');
+      if (footerUpgrade) {
+        footerUpgrade.href = isShop
+          ? '../pricing-plans/PricingPlans.html'
+          : '../pricing-plans/PricingPlans.html?role=distributor';
+      }
+      const backLink = document.getElementById('backToDashboardLink');
+      if (backLink) {
+        backLink.href = isShop
+          ? '../shopkeeper-dashboard/ShopkeeperDashboard.html'
+          : '../distributor-dashboard/DistributorDashboard.html';
+      }
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('actionToast');
+      document.getElementById('actionToastText').textContent = message;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2800);
+    }
+
+    let payState = { plan: '', defaultAmount: 0, category: '', method: '', flow: '', account: '' };
+
+    function setPayStep(stepId) {
+      ['payStepMethods', 'payStepNumber', 'payStepOtp', 'payStepPin', 'payStepBank', 'payStepReceipt'].forEach((id) => {
+        const el = document.getElementById(id);
+        el.classList.toggle('hidden', id !== stepId);
+        if (id === stepId) el.classList.add('flex');
+      });
+    }
+
+    function openPaymentModal(planName, amount) {
+      payState.plan = planName;
+      payState.defaultAmount = amount;
+      document.getElementById('paymentPlanSubtitle').textContent = `${planName} · ৳${amount} / month`;
+      document.getElementById('payAmountInput').value = amount;
+      document.getElementById('bankAmount').value = amount;
+      setPayStep('payStepMethods');
+      document.getElementById('paymentModal').classList.remove('hidden');
+    }
+
+    function closePaymentModal() {
+      document.getElementById('paymentModal').classList.add('hidden');
+    }
+
+    function backToMethods() {
+      setPayStep('payStepMethods');
+    }
+
+    function selectPaymentSystem(category, method, flow) {
+      payState.category = category;
+      payState.method = method;
+      payState.flow = flow;
+      if (flow === 'bank') {
+        document.getElementById('bankMethodBadge').textContent = `${category} · ${method}`;
+        setPayStep('payStepBank');
+      } else {
+        document.getElementById('digitalMethodBadge').textContent = `${category} · ${method}`;
+        setPayStep('payStepNumber');
+      }
+    }
+
+    function submitDigitalNumber(e) {
+      e.preventDefault();
+      payState.account = document.getElementById('payPhoneInput').value.trim();
+      document.getElementById('otpSentInfo').textContent = `Enter the OTP sent to ${payState.account} (${payState.method}).`;
+      setPayStep('payStepOtp');
+    }
+
+    function submitDigitalOtp(e) {
+      e.preventDefault();
+      setPayStep('payStepPin');
+    }
+
+    function submitDigitalPin(e) {
+      e.preventDefault();
+      const paid = document.getElementById('payAmountInput').value;
+      showReceipt(payState.account, paid);
+    }
+
+    function submitBankPayment(e) {
+      e.preventDefault();
+      const card = document.getElementById('bankCardNumber').value.trim();
+      const masked = '•••• ' + card.slice(-4);
+      const paid = document.getElementById('bankAmount').value;
+      showReceipt(masked, paid);
+    }
+
+    function showReceipt(accountLabel, amount) {
+      const txnId = 'TXN-SHG-' + Math.floor(100000 + Math.random() * 900000);
+      document.getElementById('rcptTxnId').textContent = txnId;
+      document.getElementById('rcptMethod').textContent = `${payState.category} · ${payState.method}`;
+      document.getElementById('rcptAccount').textContent = accountLabel;
+      document.getElementById('rcptPlan').textContent = payState.plan;
+      document.getElementById('rcptAmount').textContent = '৳' + amount;
+      setPayStep('payStepReceipt');
+    }
+
+    const params = new URLSearchParams(window.location.search);
+    const savedRole = localStorage.getItem('shongjog_active_role');
+    const fromDist = document.referrer && (document.referrer.includes('Distributor') || document.referrer.includes('role=distributor'));
+    const initialRole = (params.get('role') === 'distributor' || window.location.hash === '#distributor' || (!params.get('role') && (savedRole === 'distributor' || fromDist)))
+      ? 'distributor'
+      : 'shopkeeper';
+    switchPricingTab(initialRole);
+  </script>
+
+
+</body></html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="../assets/shongjog-logo.png">
+  <title>সংযোগ - (SHONGJOG) — Add New Stock</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emerald-brand': '#059669',
+        'warning': '#B44E1E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FCE8DD',
+        'on-warning-container': '#7C2D12',
+        'warm-accent': '#C25E28',
+        'light-primary': '#1D2B3E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#334155',
+        'light-on-primary-container': '#9EADC5',
+        'light-secondary': '#595F68',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DEE2EE',
+        'light-on-secondary-container': '#1D2B3E',
+        'light-tertiary': '#38270A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#503D1E',
+        'light-on-tertiary-container': '#C3A881',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F3F5',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DBD9DB',
+        'light-surface-bright': '#FBF9FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F5',
+        'light-surface-container': '#EFEDEF',
+        'light-surface-container-high': '#EAE7E9',
+        'light-surface-container-highest': '#E4E2E4',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#E1E2E9',
+        'light-on-surface-variant': '#44474C',
+        'light-outline': '#75777D',
+        'light-outline-variant': '#C5C6CD',
+        'light-inverse-surface': '#303032',
+        'light-inverse-on-surface': '#F2F0F2',
+        'light-inverse-primary': '#115E59',
+        'dark-primary': '#B9C7E0',
+        'dark-on-primary': '#233144',
+        'dark-primary-container': '#334155',
+        'dark-on-primary-container': '#9EADC5',
+        'dark-secondary': '#C2C6D1',
+        'dark-on-secondary': '#2C3139',
+        'dark-secondary-container': '#424750',
+        'dark-on-secondary-container': '#B0B5C0',
+        'dark-tertiary': '#DFC299',
+        'dark-on-tertiary': '#3F2D10',
+        'dark-tertiary-container': '#503D1E',
+        'dark-on-tertiary-container': '#C3A881',
+        'dark-error': '#E89B96',
+        'dark-on-error': '#3B1010',
+        'dark-error-container': '#5C2323',
+        'dark-on-error-container': '#F2C4C0',
+        'dark-background': '#131315',
+        'dark-on-background': '#E4E2E4',
+        'dark-surface': '#131315',
+        'dark-surface-dim': '#131315',
+        'dark-surface-bright': '#39393B',
+        'dark-surface-container-lowest': '#0E0E10',
+        'dark-surface-container-low': '#1B1B1D',
+        'dark-surface-container': '#1F1F21',
+        'dark-surface-container-high': '#2A2A2B',
+        'dark-surface-container-highest': '#343536',
+        'dark-on-surface': '#E4E2E4',
+        'dark-surface-variant': '#44474C',
+        'dark-on-surface-variant': '#C5C6CD',
+        'dark-outline': '#8E9197',
+        'dark-outline-variant': '#44474C',
+        'dark-inverse-surface': '#E4E2E4',
+        'dark-inverse-on-surface': '#303032',
+        'dark-inverse-primary': '#1E293B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+        'brand-bn': ['"Hind Siliguri"', '"Noto Sans Bengali"', 'sans-serif'],
+        'brand-en': ['"Jost"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Hind+Siliguri:wght@600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Jost:wght@400;500&amp;family=Noto+Sans+Bengali:wght@500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+      html, body { max-width: 100%; overflow-x: hidden; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen w-full overflow-x-hidden flex flex-col">
+
+    <!-- Contextual Top Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant shadow-sm">
+      <div class="w-full max-w-6xl mx-auto px-3 sm:px-page-margin py-2 flex items-center gap-gutter-sm min-w-0">
+        <a href="../shopkeeper-dashboard/ShopkeeperDashboard.html" aria-label="Back to Shopkeeper Dashboard" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary shrink-0">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <div class="flex flex-col">
+          <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Add New Stock</h1>
+          <span class="text-label-sm text-light-on-surface-variant inline-flex items-baseline gap-1 whitespace-nowrap">
+            <span class="font-brand-bn font-bold">সংযোগ</span>
+            <span class="font-brand-en font-normal tracking-wide">- (SHONGJOG)</span>
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-6xl w-full mx-auto px-3 sm:px-page-margin pt-7 pb-8 md:pt-9 md:pb-10 min-w-0 grid grid-cols-1 lg:grid-cols-12 gap-section items-start">
+
+      <!-- Highlighted Green-Bordered Camera Scan Box -->
+      <button type="button" onclick="simulateScan()" data-component-id="card-scan-trigger" data-component-type="card" data-component-variant="interactive" class="lg:col-span-5 w-full lg:min-h-[320px] rounded-md border-2 border-dashed border-light-primary bg-light-surface-container-low p-gutter-xl flex flex-col items-center justify-center text-center gap-gutter-md transition-colors duration-state-change ease-state-change hover:bg-light-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <div class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-sm">
+          <span class="material-symbols-outlined text-[26px]" aria-hidden="true">qr_code_scanner</span>
+        </div>
+        <span class="font-title text-title-md text-light-primary text-balance max-w-xs" data-design-text-token="title-md">
+          Tap to Scan Product Barcode or Expiry Label (AI Auto-Fill)
+        </span>
+      </button>
+
+      <!-- Pre-filled AI Detected Demo Form -->
+      <form onsubmit="handleSaveStock(event)" class="lg:col-span-7 bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg shadow-sm">
+
+        <!-- Product Name -->
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="productName" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Product Name</label>
+          <input id="productName" type="text" value="PRAN UHT Milk 1L" class="w-full min-h-11 px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-lg text-light-on-surface focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+
+        <!-- Quantity & Buying Price -->
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="quantityInput" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Quantity</label>
+            <input id="quantityInput" type="text" value="24 Packs" class="w-full min-h-11 px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-lg text-light-on-surface tabular-nums focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="priceInput" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Buying Price</label>
+            <input id="priceInput" type="text" value="৳85 / pack" class="w-full min-h-11 px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-lg text-light-on-surface tabular-nums focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+        </div>
+
+        <!-- Expiry Date with AI Verified Badge -->
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <label for="expiryInput" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Expiry Date</label>
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified</span>
+              <span data-design-text-token="label-sm">AI Verified</span>
+            </span>
+          </div>
+          <input id="expiryInput" type="text" value="18 Dec 2026" class="w-full min-h-11 px-gutter-md py-gutter-sm rounded bg-light-surface-container-low border border-light-primary text-body-lg text-light-on-surface tabular-nums focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+
+        <!-- Save to Inventory Button -->
+        <button id="saveStockBtn" type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md min-h-12 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inventory</span>
+          <span data-design-text-token="label-lg">Save to Inventory</span>
+        </button>
+
+      </form>
+
+    </main>
+
+    <!-- Footer (Website 3-column section + @2026, SHONGJOG.app separated by a line) -->
+    <footer id="footer-contact" class="bg-light-surface border-t border-light-outline-variant mt-gutter-md">
+      <div class="grid grid-cols-1 md:grid-cols-3 max-w-6xl mx-auto px-page-margin pt-6 pb-4 gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs md:items-start md:text-left">
+          <span class="text-title-lg text-light-primary inline-flex items-baseline gap-1 whitespace-nowrap">
+            <span class="font-brand-bn font-bold">সংযোগ</span>
+            <span class="font-brand-en font-normal tracking-wide">- (SHONGJOG)</span>
+          </span>
+          <p class="text-body-md text-light-on-surface-variant text-pretty max-w-xs" data-design-text-token="body-md">Smart inventory, AI expiry alerts, and direct restock connecting Bangladesh&#39;s neighborhood mudi dokans with trusted distributors.</p>
+        </div>
+        <div class="flex flex-col md:items-center md:text-center">
+          <a id="footerUpgradeLink" href="../pricing-plans/PricingPlans.html" class="w-full max-w-xs rounded-md bg-light-secondary-container/60 border border-light-primary/40 hover:border-light-primary hover:bg-light-secondary-container px-gutter-md py-gutter-sm flex flex-col items-center text-center gap-1 transition-colors">
+            <span class="inline-flex items-center gap-gutter-xs font-title text-title-md text-light-primary" data-design-text-token="title-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">workspace_premium</span>
+              <span>Upgrade Your Plan</span>
+            </span>
+            <p class="text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">Unlock AI alerts, higher limits &amp; priority support.</p>
+            <span class="mt-1 inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded bg-light-primary text-light-on-primary font-label text-label-md">
+              <span data-design-text-token="label-md">Upgrade Now</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+        </div>
+        <div class="flex flex-col gap-1 md:items-end md:text-right">
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Contact Support</h3>
+          <a href="tel:+8801711000000" class="font-mono text-mono-sm text-light-on-surface-variant hover:text-light-primary tabular-nums" data-design-text-token="mono-sm">+880 1711-000000</a>
+          <a href="mailto:support@shongjog.com.bd" class="text-body-md text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-md">support@shongjog.com.bd</a>
+          <div class="flex items-center gap-gutter-sm pt-1 md:justify-end">
+            <a href="https://facebook.com/shongjog.bd" target="_blank" rel="noopener noreferrer" aria-label="SHONGJOG Facebook Page" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary hover:bg-light-secondary-container">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"></path></svg>
+            </a>
+            <a href="https://wa.me/8801711000000" target="_blank" rel="noopener noreferrer" aria-label="Message SHONGJOG on WhatsApp" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary hover:bg-light-secondary-container">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.08c-.24.68-1.42 1.3-1.96 1.38-.5.08-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.79 1.31 1.7 2.12 1.17 1.04 2.16 1.36 2.46 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.12.07.7-.17 1.38z"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="md:border-t md:border-light-outline-variant py-2 px-page-margin text-center">
+        <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">@2026, <span class="font-brand-bn font-bold">সংযোগ</span> <span class="font-brand-en font-normal tracking-wide">- (SHONGJOG)</span></p>
+      </div>
+    </footer>
+
+    <!-- Action Toast -->
+    <div id="actionToast" role="status" aria-live="polite" class="hidden fixed bottom-gutter-lg left-1/2 -translate-x-1/2 z-40 bg-light-inverse-surface text-light-inverse-on-surface px-gutter-lg py-gutter-sm rounded-full shadow-md flex items-center gap-gutter-sm max-w-xs w-max">
+      <span class="material-symbols-outlined text-[18px] text-light-inverse-primary shrink-0" aria-hidden="true">check_circle</span>
+      <span id="actionToastText" class="text-label-md font-label" data-design-text-token="label-md">Saved</span>
+    </div>
+
+  </div>
+
+  <script>
+    function showToast(message) {
+      const toast = document.getElementById('actionToast');
+      const text = document.getElementById('actionToastText');
+      text.textContent = message;
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2800);
+    }
+
+    function simulateScan() {
+      showToast('AI Scan: PRAN UHT Milk 1L · 18 Dec 2026 verified');
+    }
+
+    const addStockParams = new URLSearchParams(window.location.search);
+    const isDistributor = addStockParams.get('role') === 'distributor' || (addStockParams.get('role') !== 'shopkeeper' && (localStorage.getItem('shongjog_active_role') === 'distributor' || (document.referrer && document.referrer.includes('Distributor'))));
+
+    function handleSaveStock(e) {
+      e.preventDefault();
+      const name = document.getElementById('productName').value.trim() || 'Item';
+      const storeName = isDistributor
+        ? 'Rahman Enterprise'
+        : 'Mayer Doa Store';
+      showToast(name + ' saved to ' + storeName + ' inventory');
+    }
+
+    if (isDistributor) {
+      const backLink = document.querySelector('header a[href*="ShopkeeperDashboard"]');
+      if (backLink) backLink.href = '../distributor-dashboard/DistributorDashboard.html';
+      const upgLink = document.getElementById('footerUpgradeLink');
+      if (upgLink) upgLink.href = '../pricing-plans/DistributorPricingPlans.html';
+    }
+  </script>
+
+
+</body></html>

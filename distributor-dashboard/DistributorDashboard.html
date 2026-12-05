@@ -1,0 +1,1418 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="../assets/shongjog-logo.png">
+  <title>সংযোগ - (SHONGJOG) — Distributor Dashboard</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emerald-brand': '#059669',
+        'warning': '#B44E1E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FCE8DD',
+        'on-warning-container': '#7C2D12',
+        'warm-accent': '#C25E28',
+        'light-primary': '#1D2B3E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#334155',
+        'light-on-primary-container': '#9EADC5',
+        'light-secondary': '#595F68',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DEE2EE',
+        'light-on-secondary-container': '#1D2B3E',
+        'light-tertiary': '#38270A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#503D1E',
+        'light-on-tertiary-container': '#C3A881',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F3F5',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DBD9DB',
+        'light-surface-bright': '#FBF9FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F5',
+        'light-surface-container': '#EFEDEF',
+        'light-surface-container-high': '#EAE7E9',
+        'light-surface-container-highest': '#E4E2E4',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#E1E2E9',
+        'light-on-surface-variant': '#44474C',
+        'light-outline': '#75777D',
+        'light-outline-variant': '#C5C6CD',
+        'light-inverse-surface': '#303032',
+        'light-inverse-on-surface': '#F2F0F2',
+        'light-inverse-primary': '#115E59',
+        'dark-primary': '#B9C7E0',
+        'dark-on-primary': '#233144',
+        'dark-primary-container': '#334155',
+        'dark-on-primary-container': '#9EADC5',
+        'dark-secondary': '#C2C6D1',
+        'dark-on-secondary': '#2C3139',
+        'dark-secondary-container': '#424750',
+        'dark-on-secondary-container': '#B0B5C0',
+        'dark-tertiary': '#DFC299',
+        'dark-on-tertiary': '#3F2D10',
+        'dark-tertiary-container': '#503D1E',
+        'dark-on-tertiary-container': '#C3A881',
+        'dark-error': '#E89B96',
+        'dark-on-error': '#3B1010',
+        'dark-error-container': '#5C2323',
+        'dark-on-error-container': '#F2C4C0',
+        'dark-background': '#131315',
+        'dark-on-background': '#E4E2E4',
+        'dark-surface': '#131315',
+        'dark-surface-dim': '#131315',
+        'dark-surface-bright': '#39393B',
+        'dark-surface-container-lowest': '#0E0E10',
+        'dark-surface-container-low': '#1B1B1D',
+        'dark-surface-container': '#1F1F21',
+        'dark-surface-container-high': '#2A2A2B',
+        'dark-surface-container-highest': '#343536',
+        'dark-on-surface': '#E4E2E4',
+        'dark-surface-variant': '#44474C',
+        'dark-on-surface-variant': '#C5C6CD',
+        'dark-outline': '#8E9197',
+        'dark-outline-variant': '#44474C',
+        'dark-inverse-surface': '#E4E2E4',
+        'dark-inverse-on-surface': '#303032',
+        'dark-inverse-primary': '#1E293B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+        'brand-bn': ['"Hind Siliguri"', '"Noto Sans Bengali"', 'sans-serif'],
+        'brand-en': ['"Jost"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Hind+Siliguri:wght@600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Jost:wght@400;500&amp;family=Noto+Sans+Bengali:wght@500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    html { scroll-behavior: smooth; }
+      html, body { max-width: 100%; overflow-x: hidden; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen w-full overflow-x-hidden flex flex-col">
+
+    <!-- Top Navbar -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant shadow-sm">
+      <div class="w-full max-w-7xl mx-auto px-3 sm:px-page-margin py-2 flex flex-col gap-1.5 min-w-0">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <!-- Brand Logo -->
+          <div class="flex items-center gap-1.5 sm:gap-gutter-sm min-w-0">
+            <img src="../assets/shongjog-logo.png" alt="সংযোগ - (SHONGJOG) Logo" class="w-8 h-8 object-contain rounded shrink-0 -translate-y-0.5">
+            <span class="text-[15px] sm:text-title-md md:text-title-lg text-light-on-surface leading-none inline-flex items-center gap-1 whitespace-nowrap truncate">
+              <span class="font-brand-bn font-bold leading-none">সংযোগ</span>
+              <span class="font-brand-en font-normal tracking-wide leading-none">- (SHONGJOG)</span>
+            </span>
+          </div>
+
+          <!-- Desktop / Laptop Open Navbar Links -->
+          <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+            <button type="button" onclick="showSection(&#39;home&#39;)" data-nav-btn="home" class="font-label text-label-lg text-light-primary hover:text-light-primary-container transition-colors duration-state-change">
+              <span data-i18n="nav_home" data-design-text-token="label-lg">Home</span>
+            </button>
+            <button type="button" onclick="showSection(&#39;products&#39;)" data-nav-btn="products" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+              <span data-i18n="nav_products" data-design-text-token="label-lg">Products</span>
+            </button>
+            <button type="button" onclick="showSection(&#39;shopkeepers&#39;)" data-nav-btn="shopkeepers" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+              <span data-i18n="nav_shopkeepers" data-design-text-token="label-lg">Shopkeepers</span>
+            </button>
+            <button type="button" onclick="showSection(&#39;orders&#39;)" data-nav-btn="orders" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+              <span data-i18n="nav_orders" data-design-text-token="label-lg">Orders</span>
+            </button>
+            <button type="button" data-nav-btn="pricing" onclick="showSection('pricing')" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+              <span data-i18n="nav_pricing" data-design-text-token="label-lg">Pricing</span>
+            </button>
+            <a href="#footer-contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+              <span data-i18n="nav_contact" data-design-text-token="label-lg">Contact</span>
+            </a>
+          </nav>
+
+          <!-- Top Right Controls: Language/Theme (Desktop) + Cart + Profile + 3-Dots Menu -->
+          <div class="flex items-center gap-1.5 sm:gap-gutter-sm shrink-0">
+            <button type="button" onclick="toggleLanguage()" aria-label="Switch language" class="hidden lg:inline-flex items-center gap-gutter-xs px-gutter-sm py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:bg-light-surface-container">
+              <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">translate</span>
+              <span id="desktopLangLabel">বাংলা</span>
+            </button>
+            <a href="../distributor-dashboard-dark/DistributorDashboardDark.html" aria-label="Switch to Dark Mode" class="hidden lg:inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container shrink-0">
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">dark_mode</span>
+            </a>
+            <!-- Cart Icon Button -->
+            <a href="../restock-cart/RestockCart.html?role=distributor" aria-label="Open company restock cart" class="relative inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change shrink-0">
+              <span class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">shopping_cart</span>
+              <span id="distCartBadge" class="absolute -top-1 -right-1 min-w-5 h-5 px-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm flex items-center justify-center tabular-nums">3</span>
+            </a>
+
+            <!-- Profile Icon Button -->
+            <button id="profileBtn" type="button" onclick="openProfileModal()" aria-label="Open distributor profile" class="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-light-secondary-container border border-light-primary text-light-on-secondary-container hover:bg-light-surface-variant transition-colors duration-state-change overflow-hidden shrink-0">
+              <img id="headerProfileImg" src alt="Profile" class="hidden w-full h-full object-cover">
+              <span id="headerProfileIcon" class="material-symbols-outlined text-[20px] text-light-primary" aria-hidden="true">person</span>
+            </button>
+
+            <!-- 3-Dots Dropdown Menu (Mobile & Desktop) -->
+            <div class="relative">
+              <button id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false" onclick="toggleMobileMenu()" class="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">more_vert</span>
+              </button>
+
+              <div id="mobileDropdown" class="hidden absolute right-0 top-12 w-64 bg-light-surface border border-light-outline-variant rounded-md shadow-lg py-gutter-xs z-50 flex flex-col">
+                <button type="button" onclick="showSection(&#39;home&#39;); toggleMobileMenu(false)" class="w-full text-left px-gutter-lg py-gutter-sm flex items-center gap-gutter-sm text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">home</span>
+                  <span data-i18n="nav_home" data-design-text-token="label-lg">Home</span>
+                </button>
+                <button type="button" onclick="showSection(&#39;products&#39;); toggleMobileMenu(false)" class="w-full text-left px-gutter-lg py-gutter-sm flex items-center gap-gutter-sm text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">inventory_2</span>
+                  <span data-i18n="nav_products" data-design-text-token="label-lg">Products</span>
+                </button>
+                <button type="button" onclick="showSection(&#39;shopkeepers&#39;); toggleMobileMenu(false)" class="w-full text-left px-gutter-lg py-gutter-sm flex items-center gap-gutter-sm text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">store</span>
+                  <span data-i18n="nav_shopkeepers" data-design-text-token="label-lg">Shopkeepers</span>
+                </button>
+                <button type="button" onclick="showSection(&#39;orders&#39;); toggleMobileMenu(false)" class="w-full text-left px-gutter-lg py-gutter-sm flex items-center gap-gutter-sm text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">route</span>
+                  <span data-i18n="nav_orders_tracking" data-design-text-token="label-lg">Orders &amp; Tracking</span>
+                </button>
+                <button type="button" onclick="jumpToHomeSection(&#39;section-dist-orders&#39;); toggleMobileMenu(false)" class="w-full text-left px-gutter-lg py-gutter-sm flex items-center gap-gutter-sm text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg border-t border-light-outline-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">receipt_long</span>
+                  <span data-i18n="orders_title" data-design-text-token="label-lg">Incoming Shop Orders</span>
+                </button>
+                <button type="button" onclick="jumpToHomeSection(&#39;section-dist-fillup&#39;); toggleMobileMenu(false)" class="w-full text-left px-gutter-lg py-gutter-sm flex items-center gap-gutter-sm text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+                  <span class="material-symbols-outlined text-[18px] text-light-error shrink-0" aria-hidden="true">warning</span>
+                  <span data-design-text-token="label-lg">Urgent Stock Fill-Up Alerts</span>
+                </button>
+                <button type="button" onclick="jumpToHomeSection(&#39;section-dist-analytics&#39;); toggleMobileMenu(false)" class="w-full text-left px-gutter-lg py-gutter-sm flex items-center gap-gutter-sm text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+                  <span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0" aria-hidden="true">bar_chart</span>
+                  <span data-i18n="analytics_title" data-design-text-token="label-lg">Weekly Demand Analytics</span>
+                </button>
+                <a href="../add-stock/AddStock.html?role=distributor" class="w-full text-left px-gutter-lg py-gutter-sm flex items-center gap-gutter-sm text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg border-t border-light-outline-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">add_box</span>
+                  <span data-design-text-token="label-lg">Add New Stock</span>
+                </a>
+                <a href="../restock-cart/RestockCart.html?role=distributor" class="w-full text-left px-gutter-lg py-gutter-sm flex items-center gap-gutter-sm text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">shopping_cart</span>
+                  <span data-design-text-token="label-lg">Restock Cart</span>
+                </a>
+                <a href="../sales-analytics/SalesAnalytics.html?role=distributor" class="w-full text-left px-gutter-lg py-gutter-sm flex items-center gap-gutter-sm text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+                  <span class="material-symbols-outlined text-[18px] text-emerald-brand shrink-0" aria-hidden="true">monitoring</span>
+                  <span data-design-text-token="label-lg">Sales &amp; Profit Analytics</span>
+                </a>
+                <button type="button" onclick="showSection('pricing'); toggleMobileMenu(false)" class="w-full text-left px-gutter-lg py-gutter-sm flex items-center gap-gutter-sm text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">sell</span>
+                  <span data-i18n="nav_pricing" data-design-text-token="label-lg">Plans &amp; Pricing</span>
+                </button>
+                <button type="button" onclick="openProfileModal(); toggleMobileMenu(false)" class="w-full text-left px-gutter-lg py-gutter-sm flex items-center gap-gutter-sm text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg border-t border-light-outline-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">person</span>
+                  <span data-design-text-token="label-lg">My Profile</span>
+                </button>
+                <button id="langToggleBtn" type="button" onclick="toggleLanguage(); toggleMobileMenu(false)" aria-label="Switch language" class="w-full text-left px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-sm text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+                  <span class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">translate</span>
+                    <span data-design-text-token="label-lg">Language</span>
+                  </span>
+                  <span id="langLabel" class="px-gutter-sm py-0.5 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">বাংলা</span>
+                </button>
+                <a href="../distributor-dashboard-dark/DistributorDashboardDark.html" class="w-full text-left px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-sm text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">
+                  <span class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">dark_mode</span>
+                    <span data-design-text-token="label-lg">Dark Mode</span>
+                  </span>
+                  <span class="px-gutter-sm py-0.5 rounded bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Off</span>
+                </a>
+                <button type="button" onclick="handleContactAction(); toggleMobileMenu(false)" class="w-full text-left px-gutter-lg py-gutter-sm flex items-center gap-gutter-sm text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg border-t border-light-outline-variant">
+                  <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0" aria-hidden="true">support_agent</span>
+                  <span data-i18n="nav_contact" data-design-text-token="label-lg">Contact</span>
+                </button>
+                <button type="button" onclick="handleLogout(); toggleMobileMenu(false)" class="w-full text-left px-gutter-lg py-gutter-sm flex items-center gap-gutter-sm text-light-error hover:bg-light-error-container/30 font-label text-label-lg border-t border-light-outline-variant">
+                  <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">logout</span>
+                  <span data-i18n="nav_logout" data-design-text-token="label-lg">Log Out</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Distributor Name Badge -->
+        <div class="flex items-center justify-between gap-gutter-sm min-w-0 max-w-full">
+          <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex max-w-full min-w-0 items-center gap-gutter-xs px-2.5 sm:px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+            <span class="material-symbols-outlined text-[15px] shrink-0" aria-hidden="true">local_shipping</span>
+            <span id="distHomeBadgeText" class="truncate" data-design-text-token="label-md">Rahman Enterprise · Dhaka North · Tariqul Islam</span>
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Responsive Workspace (Desktop Sidebar + Main Content) -->
+    <div class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-page-margin pt-7 pb-8 md:pt-9 md:pb-10 flex items-start gap-gutter-xl min-w-0">
+
+      <!-- Desktop Sidebar (visible on lg+) -->
+      <aside aria-label="Distributor workspace navigation" class="hidden lg:flex lg:flex-col lg:w-64 shrink-0 gap-gutter-md sticky top-28">
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-sm flex flex-col gap-1 shadow-sm">
+          <span class="px-gutter-sm py-1 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wide">Workspace</span>
+          <button type="button" onclick="showSection(&#39;home&#39;)" data-sidebar-btn="home" class="w-full text-left px-gutter-md py-gutter-sm rounded flex items-center gap-gutter-sm font-label text-label-md bg-light-secondary-container text-light-primary transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+            <span data-i18n="nav_home">Home</span>
+          </button>
+          <button type="button" onclick="showSection(&#39;products&#39;)" data-sidebar-btn="products" class="w-full text-left px-gutter-md py-gutter-sm rounded flex items-center gap-gutter-sm font-label text-label-md text-light-on-surface hover:bg-light-surface-container-low transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">inventory_2</span>
+            <span data-i18n="nav_products">Products</span>
+          </button>
+          <button type="button" onclick="showSection(&#39;shopkeepers&#39;)" data-sidebar-btn="shopkeepers" class="w-full text-left px-gutter-md py-gutter-sm rounded flex items-center gap-gutter-sm font-label text-label-md text-light-on-surface hover:bg-light-surface-container-low transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">store</span>
+            <span data-i18n="nav_shopkeepers">Shopkeepers</span>
+          </button>
+          <button type="button" onclick="showSection(&#39;orders&#39;)" data-sidebar-btn="orders" class="w-full text-left px-gutter-md py-gutter-sm rounded flex items-center gap-gutter-sm font-label text-label-md text-light-on-surface hover:bg-light-surface-container-low transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">route</span>
+            <span data-i18n="nav_orders_tracking">Orders &amp; Tracking</span>
+          </button>
+        </div>
+
+        <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-sm flex flex-col gap-1 shadow-sm">
+          <span class="px-gutter-sm py-1 font-label text-label-sm text-light-on-surface-variant uppercase tracking-wide">Tools</span>
+          <a href="../add-stock/AddStock.html?role=distributor" class="w-full text-left px-gutter-md py-gutter-sm rounded flex items-center gap-gutter-sm font-label text-label-md text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">add_box</span>
+            <span>Add New Stock</span>
+          </a>
+          <a href="../restock-cart/RestockCart.html?role=distributor" class="w-full text-left px-gutter-md py-gutter-sm rounded flex items-center gap-gutter-sm font-label text-label-md text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">shopping_cart</span>
+            <span>Restock Cart</span>
+          </a>
+          <a href="../sales-analytics/SalesAnalytics.html?role=distributor" class="w-full text-left px-gutter-md py-gutter-sm rounded flex items-center gap-gutter-sm font-label text-label-md text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[18px] text-emerald-brand" aria-hidden="true">monitoring</span>
+            <span>Sales &amp; Profit Analytics</span>
+          </a>
+          <button type="button" data-sidebar-btn="pricing" onclick="showSection('pricing')" class="w-full text-left px-gutter-md py-gutter-sm rounded flex items-center gap-gutter-sm font-label text-label-md text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">sell</span>
+            <span data-i18n="nav_pricing">Plans &amp; Pricing</span>
+          </button>
+          <button type="button" onclick="handleLogout()" class="mt-1 pt-2 border-t border-light-outline-variant w-full text-left px-gutter-md py-gutter-sm rounded flex items-center gap-gutter-sm font-label text-label-md text-light-error hover:bg-light-error-container/30">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+            <span data-i18n="nav_logout">Log Out</span>
+          </button>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="flex-1 min-w-0 flex flex-col gap-section">
+
+      <!-- SECTION: HOME (Top Action + Incoming Orders + Urgent Stock Fill-Up Alerts + Weekly Demand Analytics) -->
+      <div id="section-home" class="flex flex-col gap-section min-w-0">
+
+        <!-- Home Top Action Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm min-w-0">
+          <h2 class="font-headline text-title-lg sm:text-headline-md min-w-0 text-light-on-surface" data-design-text-token="headline-md">Distributor Overview</h2>
+          <a href="../add-stock/AddStock.html?role=distributor" class="inline-flex items-center justify-center gap-gutter-xs px-3 sm:px-gutter-md py-1.5 sm:py-gutter-sm min-h-9 sm:min-h-10 rounded bg-light-primary text-light-on-primary font-label text-label-sm sm:text-label-md hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_box</span>
+            <span data-design-text-token="label-md">Add New Stock</span>
+          </a>
+        </div>
+
+        <!-- Today's Sales KPI -->
+        <section aria-labelledby="dist-kpi-heading" class="flex flex-col gap-gutter-md">
+          <h2 id="dist-kpi-heading" class="sr-only font-title text-title-md" data-design-text-token="title-md">Sales Summary</h2>
+          <a href="../sales-analytics/SalesAnalytics.html?role=distributor" data-component-id="card-kpi-hero" data-component-type="card" data-component-variant="outlined" class="bg-light-surface border border-light-outline-variant hover:border-light-primary rounded-md p-gutter-lg flex items-center justify-between gap-gutter-md transition-colors">
+            <div class="flex flex-col gap-gutter-xs">
+              <p class="text-label-md text-light-on-surface-variant font-label" data-design-text-token="label-md">Today&#39;s Sales</p>
+              <p class="font-headline text-display-lg-mobile md:text-headline-lg text-light-primary tabular-nums" data-design-text-token="display-lg-mobile">৳68,450</p>
+              <span class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-primary">
+                <span>View Daily, Monthly &amp; Profit Analytics</span>
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+            <div class="w-11 h-11 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">payments</span>
+            </div>
+          </a>
+        </section>
+
+        <!-- Incoming Shop Orders -->
+        <section id="section-dist-orders" aria-labelledby="orders-heading" class="flex flex-col gap-gutter-md scroll-mt-20">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm min-w-0">
+            <h2 id="orders-heading" class="font-headline text-headline-md text-light-on-surface" data-i18n="orders_title" data-design-text-token="headline-md">Incoming Shop Orders</h2>
+            <div class="flex items-center gap-gutter-sm">
+              <button type="button" onclick="showSection(&#39;orders&#39;)" class="font-label text-label-md text-light-primary hover:underline">Track All Orders</button>
+              <span id="incomingOrdersCount" class="inline-flex items-center justify-center min-w-6 h-6 px-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md tabular-nums" data-design-text-token="label-md">2</span>
+            </div>
+          </div>
+
+          <div id="incomingOrdersGrid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <!-- Rendered dynamically from shared shongjog_orders_v1 -->
+          </div>
+        </section>
+
+        <!-- Desktop 2-Column Workspace Grid (Fill-Up Alerts + Weekly Demand Analytics) -->
+        <div class="grid grid-cols-1 xl:grid-cols-12 gap-section items-start">
+
+        <!-- Urgent Stock Fill-Up Alerts (Uniform width & height, Low-to-High Quantity, above Weekly Demand Analytics) -->
+        <section id="section-dist-fillup" aria-labelledby="fillup-heading" class="xl:col-span-7 flex flex-col gap-gutter-md scroll-mt-20 min-w-0">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm min-w-0">
+            <h2 id="fillup-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Urgent Stock Fill-Up Alerts</h2>
+            <span id="fillupAlertCount" class="inline-flex items-center justify-center min-w-6 h-6 px-gutter-sm rounded-full bg-light-error text-light-on-error font-label text-label-md tabular-nums" data-design-text-token="label-md">2</span>
+          </div>
+          <div id="fillupAlertsList" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+            <!-- Rendered dynamically in uniform cards sorted lowest to highest quantity -->
+          </div>
+        </section>
+
+        <!-- Weekly Demand Analytics -->
+        <section id="section-dist-analytics" aria-labelledby="analytics-heading" class="xl:col-span-5 flex flex-col gap-gutter-md scroll-mt-20 min-w-0">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <h2 id="analytics-heading" class="font-headline text-headline-md text-light-on-surface" data-i18n="analytics_title" data-design-text-token="headline-md">Weekly Demand Analytics</h2>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md shrink-0">
+              <span class="material-symbols-outlined text-[15px] text-emerald-brand" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-md">AI Demand Forecast</span>
+            </span>
+          </div>
+
+          <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-md pb-gutter-sm border-b border-light-outline-variant">
+              <div class="flex items-center gap-gutter-md">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="inline-block w-3 h-3 rounded-sm bg-light-inverse-primary" aria-hidden="true"></span>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">High Demand</span>
+                </div>
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="inline-block w-3 h-3 rounded-sm bg-warm-accent" aria-hidden="true"></span>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Low Demand</span>
+                </div>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">This Week</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Soyabean Oil</span>
+                  <span class="font-label text-label-md text-light-inverse-primary tabular-nums" data-design-text-token="label-md">142 units</span>
+                </div>
+                <div class="w-full h-3 rounded-full bg-light-surface-container overflow-hidden"><div class="h-3 rounded-full bg-light-inverse-primary w-11/12"></div></div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Miniket Rice</span>
+                  <span class="font-label text-label-md text-light-inverse-primary tabular-nums" data-design-text-token="label-md">128 units</span>
+                </div>
+                <div class="w-full h-3 rounded-full bg-light-surface-container overflow-hidden"><div class="h-3 rounded-full bg-light-inverse-primary w-5/6"></div></div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Atta</span>
+                  <span class="font-label text-label-md text-light-inverse-primary tabular-nums" data-design-text-token="label-md">110 units</span>
+                </div>
+                <div class="w-full h-3 rounded-full bg-light-surface-container overflow-hidden"><div class="h-3 rounded-full bg-light-inverse-primary w-3/4"></div></div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Imported Biscuits</span>
+                  <span class="font-label text-label-md text-warning tabular-nums" data-design-text-token="label-md">28 units</span>
+                </div>
+                <div class="w-full h-3 rounded-full bg-light-surface-container overflow-hidden"><div class="h-3 rounded-full bg-warm-accent w-1/4"></div></div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Jam</span>
+                  <span class="font-label text-label-md text-warning tabular-nums" data-design-text-token="label-md">19 units</span>
+                </div>
+                <div class="w-full h-3 rounded-full bg-light-surface-container overflow-hidden"><div class="h-3 rounded-full bg-warm-accent w-1/5"></div></div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        </div>
+
+      </div>
+
+      <!-- SECTION: PRODUCTS (Hidden by default, opened from Navbar / 3-Dots) -->
+      <section id="section-products" aria-labelledby="products-heading" class="hidden flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <h2 id="products-heading" class="font-headline text-headline-md text-light-on-surface" data-i18n="nav_products" data-design-text-token="headline-md">Products</h2>
+          <select id="productSort" aria-label="Sort products" onchange="renderProducts()" class="min-h-10 px-gutter-md py-gutter-xs rounded bg-light-surface border border-light-outline-variant font-label text-label-md text-light-on-surface focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <option value="size-asc">Pack Size: Small → Large</option>
+            <option value="price-asc">Price: Low → High</option>
+            <option value="qty-asc">Stock: Low → High</option>
+          </select>
+        </div>
+
+        <div id="productsList" class="bg-light-surface border border-light-outline-variant rounded-md divide-y divide-light-outline-variant overflow-hidden"></div>
+      </section>
+
+      <!-- SECTION: SHOPKEEPERS (Hidden by default, opened from Navbar / 3-Dots) -->
+      <section id="section-shopkeepers" aria-labelledby="shops-heading" class="hidden flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="shops-heading" class="font-headline text-headline-md text-light-on-surface" data-i18n="nav_shopkeepers" data-design-text-token="headline-md">Shopkeepers</h2>
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Digital Notebook</span>
+        </div>
+
+        <div class="relative">
+          <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-gutter-md top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+          <input id="shopSearchInput" type="search" aria-label="Search connected shops" placeholder="Search shop, owner, or area..." oninput="filterShops(this.value)" class="w-full min-h-11 pl-10 pr-gutter-lg py-gutter-sm rounded-md bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+
+        <div id="shopDirectoryList" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <article data-shop-card data-search="mayer doa store kamrul islam mirpur-10" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Mayer Doa Store</h3>
+                <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Md. Kamrul Islam · Mirpur-10</p>
+              </div>
+              <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-md shrink-0" data-design-text-token="label-md">Low Stock Alert</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">+880 1712-345678</span>
+              <a href="tel:+8801712345678" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary hover:underline">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
+                <span data-design-text-token="label-md">Call Owner</span>
+              </a>
+            </div>
+          </article>
+
+          <article data-shop-card data-search="bismillah general store abdur rahim uttara sec-7" class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Bismillah General Store</h3>
+                <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Haji Abdur Rahim · Uttara Sec-7</p>
+              </div>
+              <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md shrink-0" data-design-text-token="label-md">Active</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant">
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">+880 1819-234567</span>
+              <a href="tel:+8801819234567" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary hover:underline">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
+                <span data-design-text-token="label-md">Call Owner</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p id="noShopsFound" class="hidden text-body-md text-light-on-surface-variant text-center py-gutter-lg" data-design-text-token="body-md">No matching shops found.</p>
+      </section>
+
+      <!-- SECTION: ORDERS & TRACKING (Opened from Navbar / 3-Dots) -->
+      <section id="section-orders" aria-labelledby="dist-orders-tracking-heading" class="hidden flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 id="dist-orders-tracking-heading" class="font-headline text-headline-md text-light-on-surface" data-i18n="nav_orders_tracking" data-design-text-token="headline-md">Orders &amp; Tracking</h2>
+            <p class="text-body-md text-light-on-surface-variant">Review accepted, dispatched, and delivered orders and update live tracking status for shopkeepers.</p>
+          </div>
+          <select id="distOrderFilter" aria-label="Filter orders by status" onchange="renderOrdersTracking()" class="min-h-10 px-gutter-md py-gutter-xs rounded bg-light-surface border border-light-outline-variant font-label text-label-md text-light-on-surface focus:outline-none focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <option value="all">All Orders</option>
+            <option value="Pending">Pending</option>
+            <option value="Accepted">Accepted</option>
+            <option value="Packed">Packed</option>
+            <option value="Dispatched">Dispatched</option>
+            <option value="Out for Delivery">Out for Delivery</option>
+            <option value="Delivered">Delivered</option>
+          </select>
+        </div>
+
+        <div id="distOrdersList" class="flex flex-col gap-gutter-md"></div>
+      </section>
+
+      <!-- SECTION: PLANS & PRICING (HIDDEN BY DEFAULT) -->
+      <section id="section-pricing" class="hidden flex-col gap-gutter-lg" aria-label="Plans and pricing">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 class="font-headline text-headline-lg text-light-on-surface">Plans &amp; Pricing</h1>
+            <p class="text-body-md text-light-on-surface-variant">Choose a monthly plan that fits your business.</p>
+          </div>
+          <a href="../pricing-plans/DistributorPricingPlans.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant font-label text-label-md hover:bg-light-surface-variant">
+            <span>Full Comparison &amp; Checkout</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Basic -->
+          <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-md text-light-on-surface">Basic</h2>
+                <span class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Free Tier</span>
+              </div>
+              <div class="flex items-baseline gap-1">
+                <span class="font-headline text-display-sm text-light-on-surface tabular-nums">৳0</span>
+                <span class="font-label text-label-md text-light-on-surface-variant">/ month</span>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm text-body-md text-light-on-surface">
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand" aria-hidden="true">check_circle</span><span>Up to <strong>50 stores</strong></span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand" aria-hidden="true">check_circle</span><span>Up to <strong>500 products</strong></span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand" aria-hidden="true">check_circle</span><span>Urgent stock fill-up alerts</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand" aria-hidden="true">check_circle</span><span>Incoming shop order dispatch</span></li>
+              </ul>
+            </div>
+            <a href="../pricing-plans/DistributorPricingPlans.html" class="w-full min-h-11 rounded bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant font-label text-label-lg flex items-center justify-center hover:bg-light-surface-variant">Current Plan</a>
+          </article>
+
+          <!-- Pro -->
+          <article class="bg-light-surface border-2 border-light-primary rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-md">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-md text-light-on-surface">Pro</h2>
+                <span class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">Most Popular</span>
+              </div>
+              <div class="flex items-baseline gap-1">
+                <span class="font-headline text-display-sm text-light-primary tabular-nums">৳1,000</span>
+                <span class="font-label text-label-md text-light-on-surface-variant">/ month</span>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm text-body-md text-light-on-surface">
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand" aria-hidden="true">check_circle</span><span>Up to <strong>150 stores</strong></span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand" aria-hidden="true">check_circle</span><span>Up to <strong>1,200 products</strong></span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand" aria-hidden="true">check_circle</span><span>Live order &amp; delivery tracking</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand" aria-hidden="true">check_circle</span><span>Weekly demand analytics</span></li>
+              </ul>
+            </div>
+            <a href="../pricing-plans/DistributorPricingPlans.html" class="w-full min-h-11 rounded bg-light-primary text-light-on-primary font-label text-label-lg flex items-center justify-center hover:bg-light-primary-container">Upgrade to Pro</a>
+          </article>
+
+          <!-- Max -->
+          <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 class="font-headline text-headline-md text-light-on-surface">Max</h2>
+                <span class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-emerald-brand/15 text-emerald-brand font-label text-label-sm">Full Scale</span>
+              </div>
+              <div class="flex items-baseline gap-1">
+                <span class="font-headline text-display-sm text-light-on-surface tabular-nums">৳2,000</span>
+                <span class="font-label text-label-md text-light-on-surface-variant">/ month</span>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm text-body-md text-light-on-surface">
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand" aria-hidden="true">check_circle</span><span>Up to <strong>500 stores</strong></span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand" aria-hidden="true">check_circle</span><span>Up to <strong>2,000 products</strong></span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand" aria-hidden="true">check_circle</span><span>Multi-zone hub management</span></li>
+                <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-[18px] text-emerald-brand" aria-hidden="true">check_circle</span><span>Priority support &amp; reports</span></li>
+              </ul>
+            </div>
+            <a href="../pricing-plans/DistributorPricingPlans.html" class="w-full min-h-11 rounded bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant font-label text-label-lg flex items-center justify-center hover:bg-light-surface-variant">Upgrade to Max</a>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    </div>
+
+    <!-- Footer (Website 3-column section + @2026, SHONGJOG.app separated by a line) -->
+    <footer id="footer-contact" class="bg-light-surface border-t border-light-outline-variant mt-gutter-md">
+      <div class="grid grid-cols-1 md:grid-cols-3 max-w-7xl mx-auto px-page-margin pt-6 pb-4 gap-gutter-md">
+
+        <!-- Left: SHONGJOG Name & Description -->
+        <div class="flex flex-col gap-gutter-xs md:items-start md:text-left">
+          <span class="text-title-lg text-light-primary inline-flex items-baseline gap-1 whitespace-nowrap">
+            <span class="font-brand-bn font-bold">সংযোগ</span>
+            <span class="font-brand-en font-normal tracking-wide">- (SHONGJOG)</span>
+          </span>
+          <p class="text-body-md text-light-on-surface-variant text-pretty max-w-xs" data-design-text-token="body-md">
+            Smart inventory, AI expiry alerts, and direct restock connecting Bangladesh&#39;s neighborhood mudi dokans with trusted distributors.
+          </p>
+        </div>
+
+        <!-- Middle: Upgrade Box -->
+        <div class="flex flex-col md:items-center md:text-center">
+          <a href="../pricing-plans/DistributorPricingPlans.html" class="w-full max-w-xs rounded-md bg-light-secondary-container/60 border border-light-primary/40 hover:border-light-primary hover:bg-light-secondary-container px-gutter-md py-gutter-sm flex flex-col items-center text-center gap-1 transition-colors">
+            <span class="inline-flex items-center gap-gutter-xs font-title text-title-md text-light-primary" data-design-text-token="title-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">workspace_premium</span>
+              <span data-i18n="upgrade_title">Upgrade Your Plan</span>
+            </span>
+            <p class="text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">
+              Unlock route analytics, unlimited shops &amp; priority support.
+            </p>
+            <span class="mt-1 inline-flex items-center gap-gutter-xs px-gutter-md py-1 rounded bg-light-primary text-light-on-primary font-label text-label-md">
+              <span data-design-text-token="label-md">Upgrade Now</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+            </span>
+          </a>
+        </div>
+
+        <!-- Right: Contact Details + Facebook & WhatsApp -->
+        <div class="flex flex-col gap-1 md:items-end md:text-right">
+          <h3 class="font-title text-title-md text-light-on-surface" data-i18n="footer_contact" data-design-text-token="title-md">Contact Support</h3>
+          <a href="tel:+8801711000000" class="font-mono text-mono-sm text-light-on-surface-variant hover:text-light-primary tabular-nums" data-design-text-token="mono-sm">+880 1711-000000</a>
+          <a href="mailto:support@shongjog.com.bd" class="text-body-md text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-md">support@shongjog.com.bd</a>
+          <div class="flex items-center gap-gutter-sm pt-1 md:justify-end">
+            <a href="https://facebook.com/shongjog.bd" target="_blank" rel="noopener noreferrer" aria-label="SHONGJOG Facebook Page" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary hover:bg-light-secondary-container">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"></path></svg>
+            </a>
+            <a href="https://wa.me/8801711000000" target="_blank" rel="noopener noreferrer" aria-label="Message SHONGJOG on WhatsApp" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-primary hover:bg-light-secondary-container">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.08c-.24.68-1.42 1.3-1.96 1.38-.5.08-1.15.11-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.38.79-.38.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.61.18.3.79 1.31 1.7 2.12 1.17 1.04 2.16 1.36 2.46 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.34.07.12.07.7-.17 1.38z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+      <div class="md:border-t md:border-light-outline-variant py-2 px-page-margin text-center">
+        <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">@2026, <span class="font-brand-bn font-bold">সংযোগ</span> <span class="font-brand-en font-normal tracking-wide">- (SHONGJOG)</span></p>
+      </div>
+    </footer>
+
+    <!-- Action Toast -->
+    <div id="actionToast" role="status" aria-live="polite" class="hidden fixed bottom-gutter-lg left-1/2 -translate-x-1/2 z-40 bg-light-inverse-surface text-light-inverse-on-surface px-gutter-lg py-gutter-sm rounded-full shadow-md flex items-center gap-gutter-sm">
+      <span class="material-symbols-outlined text-[18px] text-light-inverse-primary" aria-hidden="true">check_circle</span>
+      <span id="actionToastText" class="text-label-md font-label" data-design-text-token="label-md">Updated</span>
+    </div>
+
+  </div>
+
+  <script>
+    const productsData = [
+      { id: 0, name: 'Fresh Atta 500gm', group: 'Atta', company: 'Meghna Group (Fresh Atta)', companyMeta: 'Narayanganj Depot · +880 1800-445566', wholesalePrice: 25, weightGrams: 500, price: 28, qty: 240, alertAt: 100, unit: 'bags' },
+      { id: 1, name: 'Fresh Atta 1kg', group: 'Atta', company: 'Meghna Group (Fresh Atta)', companyMeta: 'Narayanganj Depot · +880 1800-445566', wholesalePrice: 49, weightGrams: 1000, price: 54, qty: 180, alertAt: 100, unit: 'bags' },
+      { id: 2, name: 'Fresh Atta 2kg', group: 'Atta', company: 'Meghna Group (Fresh Atta)', companyMeta: 'Narayanganj Depot · +880 1800-445566', wholesalePrice: 98, weightGrams: 2000, price: 106, qty: 120, alertAt: 100, unit: 'bags' },
+      { id: 3, name: 'Fresh Atta 5kg', group: 'Atta', company: 'Meghna Group (Fresh Atta)', companyMeta: 'Narayanganj Depot · +880 1800-445566', wholesalePrice: 245, weightGrams: 5000, price: 260, qty: 65, alertAt: 80, unit: 'bags' },
+      { id: 4, name: 'Rupchanda Soyabean Oil 1L', group: 'Oil', company: 'Bangladesh Edible Oil Ltd (Rupchanda)', companyMeta: 'Tejgaon Industrial Area · +880 1700-112233', wholesalePrice: 155, weightGrams: 1000, price: 162, qty: 150, alertAt: 80, unit: 'bottles' },
+      { id: 5, name: 'Rupchanda Soyabean Oil 5L', group: 'Oil', company: 'Bangladesh Edible Oil Ltd (Rupchanda)', companyMeta: 'Tejgaon Industrial Area · +880 1700-112233', wholesalePrice: 760, weightGrams: 5000, price: 795, qty: 48, alertAt: 60, unit: 'bottles' },
+      { id: 6, name: 'PRAN UHT Milk 1L', group: 'Milk', company: 'PRAN-RFL Group', companyMeta: 'Badda Hub · +880 1700-223344', wholesalePrice: 78, weightGrams: 1000, price: 85, qty: 320, alertAt: 120, unit: 'packs' },
+      { id: 7, name: 'ACI Pure Salt 1kg', group: 'Salt', company: 'ACI Limited', companyMeta: 'Tejgaon · +880 1700-334455', wholesalePrice: 32, weightGrams: 1000, price: 36, qty: 410, alertAt: 150, unit: 'packs' }
+    ];
+
+    function getDistRestockedIds() {
+      const ids = JSON.parse(localStorage.getItem('shongjog_dist_restocked_v1') || '[]');
+      return Array.isArray(ids) ? ids : [];
+    }
+
+    function updateAlertThreshold(id, value) {
+      const item = productsData.find((p) => p.id === id);
+      if (!item) return;
+      const parsed = Math.max(0, parseInt(value, 10) || 0);
+      item.alertAt = parsed;
+      if (item.qty <= parsed) {
+        const restockedIds = getDistRestockedIds().filter((rid) => rid !== id);
+        localStorage.setItem('shongjog_dist_restocked_v1', JSON.stringify(restockedIds));
+      }
+      renderFillUpAlerts();
+      renderProducts();
+      showToast(`Alert set: ${item.name} when ≤ ${parsed} ${item.unit}`);
+    }
+
+    function restockToCompanyCart(id) {
+      const item = productsData.find((p) => p.id === id);
+      if (!item) return;
+      const cart = JSON.parse(localStorage.getItem('shongjog_dist_cart') || '{}');
+      if (!cart[item.company]) {
+        cart[item.company] = { meta: item.companyMeta, items: [] };
+      }
+      const existing = cart[item.company].items.find((i) => i.name === item.name);
+      const orderQty = Math.max(20, item.alertAt - item.qty + 40);
+      if (existing) {
+        existing.qty += orderQty;
+      } else {
+        cart[item.company].items.push({ name: item.name, price: item.wholesalePrice, qty: orderQty, unit: item.unit });
+      }
+      localStorage.setItem('shongjog_dist_cart', JSON.stringify(cart));
+      const restockedIds = getDistRestockedIds();
+      if (!restockedIds.includes(id)) {
+        restockedIds.push(id);
+        localStorage.setItem('shongjog_dist_restocked_v1', JSON.stringify(restockedIds));
+      }
+      renderFillUpAlerts();
+      window.location.href = `../restock-cart/RestockCart.html?role=distributor&group=${encodeURIComponent(item.company)}`;
+    }
+
+    function renderFillUpAlerts() {
+      const restockedIds = getDistRestockedIds();
+      const urgentItems = [...productsData]
+        .filter((i) => i.qty <= i.alertAt && !restockedIds.includes(i.id))
+        .sort((a, b) => a.qty - b.qty);
+
+      const badge = document.getElementById('fillupAlertCount');
+      if (badge) badge.textContent = urgentItems.length;
+
+      const container = document.getElementById('fillupAlertsList');
+      if (!container) return;
+      if (urgentItems.length === 0) {
+        container.innerHTML = `
+          <div class="col-span-full bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[22px] text-emerald-brand" aria-hidden="true">task_alt</span>
+              <p class="text-body-md text-light-on-surface-variant">All urgent stock items have been restocked to your company cart.</p>
+            </div>
+            <a href="../restock-cart/RestockCart.html?role=distributor" class="px-gutter-md py-gutter-xs min-h-10 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container inline-flex items-center">
+              Go to Restock Cart
+            </a>
+          </div>
+        `;
+        return;
+      }
+      container.innerHTML = urgentItems.map((item) => {
+        return `
+          <article class="h-full bg-light-surface border border-light-error bg-light-error-container/20 rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-xs min-w-0">
+                <span class="material-symbols-outlined text-[20px] text-light-error shrink-0" aria-hidden="true">warning</span>
+                <h3 class="font-title text-title-md text-light-on-surface truncate">${item.name}</h3>
+              </div>
+              <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full font-label text-label-md tabular-nums shrink-0 bg-light-error-container text-light-on-error-container">
+                ${item.qty} ${item.unit}
+              </span>
+            </div>
+            <p class="font-label text-label-sm text-light-on-surface-variant tabular-nums truncate">Alert threshold: ≤ ${item.alertAt} ${item.unit} · ${item.company}</p>
+            <button type="button" onclick="restockToCompanyCart(${item.id})" class="w-full min-h-10 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container flex items-center justify-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add_shopping_cart</span>
+              <span>Restock</span>
+            </button>
+          </article>
+        `;
+      }).join('');
+    }
+
+    const DEFAULT_SHONGJOG_ORDERS = [
+      {
+        id: 'ORD-2026-101',
+        shopName: 'Mayer Doa Store (Mirpur-10)',
+        distributor: 'Rahman Enterprise',
+        summary: '10x Rupchanda Oil 5L, 20x Fresh Atta',
+        total: 11400,
+        payment: 'Online Paid',
+        status: 'Pending',
+        trackingNote: 'Order placed by Mayer Doa Store. Waiting for distributor confirmation.',
+        updatedAt: 'Today, 10:15 AM'
+      },
+      {
+        id: 'ORD-2026-102',
+        shopName: 'Bismillah General Store (Uttara Sec-7)',
+        distributor: 'Rahman Enterprise',
+        summary: '30x PRAN Juice, 15x ACI Salt',
+        total: 6200,
+        payment: 'COD',
+        status: 'Pending',
+        trackingNote: 'Order received. Awaiting confirmation from Rahman Enterprise.',
+        updatedAt: 'Today, 11:05 AM'
+      },
+      {
+        id: 'ORD-2026-100',
+        shopName: 'Mayer Doa Store (Mirpur-10)',
+        distributor: 'Bengal Agro Traders',
+        summary: '15x Fresh Atta 2kg, 6x Rupchanda Oil 1L',
+        total: 2562,
+        payment: 'Paid (bKash)',
+        status: 'Dispatched',
+        trackingNote: 'Delivery van departed Pallabi Hub · Rider: Karim (+880 1715-889900)',
+        updatedAt: 'Today, 09:30 AM'
+      },
+      {
+        id: 'ORD-2026-099',
+        shopName: 'Mayer Doa Store (Mirpur-10)',
+        distributor: 'Rahman Enterprise',
+        summary: '24x PRAN UHT Milk 1L, 12x Aarong Dairy Ghee 200g',
+        total: 5820,
+        payment: 'Paid (Nagad)',
+        status: 'Delivered',
+        trackingNote: 'Delivered and received by Md. Kamrul Islam.',
+        updatedAt: 'Yesterday, 04:40 PM'
+      }
+    ];
+
+    function getOrders() {
+      const stored = JSON.parse(localStorage.getItem('shongjog_orders_v1') || 'null');
+      if (Array.isArray(stored)) return stored;
+      localStorage.setItem('shongjog_orders_v1', JSON.stringify(DEFAULT_SHONGJOG_ORDERS));
+      return [...DEFAULT_SHONGJOG_ORDERS];
+    }
+
+    function saveOrders(orders) {
+      localStorage.setItem('shongjog_orders_v1', JSON.stringify(orders));
+    }
+
+    function getStatusBadgeClass(status) {
+      if (status === 'Delivered') return 'bg-emerald-brand/15 text-emerald-brand';
+      if (status === 'Dispatched' || status === 'Out for Delivery') return 'bg-light-primary text-light-on-primary';
+      if (status === 'Accepted' || status === 'Packed') return 'bg-light-secondary-container text-light-on-secondary-container';
+      return 'bg-warning-container text-on-warning-container';
+    }
+
+    function renderIncomingShopOrders() {
+      const orders = getOrders();
+      const pending = orders.filter((o) => o.status === 'Pending');
+      const countEl = document.getElementById('incomingOrdersCount');
+      if (countEl) countEl.textContent = pending.length;
+      const grid = document.getElementById('incomingOrdersGrid');
+      if (!grid) return;
+      if (pending.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[22px] text-emerald-brand" aria-hidden="true">task_alt</span>
+              <p class="text-body-md text-light-on-surface-variant">All incoming shop orders have been processed.</p>
+            </div>
+            <button type="button" onclick="showSection('orders')" class="px-gutter-md py-gutter-xs min-h-10 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">
+              Open Orders &amp; Tracking
+            </button>
+          </div>
+        `;
+        return;
+      }
+      grid.innerHTML = pending.map((o) => `
+        <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <div class="flex items-center gap-gutter-xs flex-wrap">
+                <span class="font-mono text-mono-sm text-light-primary">${o.id}</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant">· ${o.payment}</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface text-balance">${o.shopName}</h3>
+              <p class="text-body-md text-light-on-surface-variant tabular-nums">${o.summary}</p>
+            </div>
+            <span class="font-headline text-title-lg text-light-primary tabular-nums shrink-0">৳${Number(o.total).toLocaleString()}</span>
+          </header>
+          <footer class="grid grid-cols-2 gap-gutter-sm mt-auto">
+            <button type="button" onclick="handleOrderAction('${o.id}', 'accept')" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-10 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg border border-light-outline-variant hover:bg-light-surface-variant">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check</span>
+              <span>Accept</span>
+            </button>
+            <button type="button" onclick="handleOrderAction('${o.id}', 'dispatch')" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-10 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">local_shipping</span>
+              <span>Dispatch</span>
+            </button>
+          </footer>
+        </article>
+      `).join('');
+    }
+
+    function renderOrdersTracking() {
+      const listEl = document.getElementById('distOrdersList');
+      if (!listEl) return;
+      const filterVal = (document.getElementById('distOrderFilter') || {}).value || 'all';
+      const orders = getOrders().filter((o) => filterVal === 'all' || o.status === filterVal);
+      if (orders.length === 0) {
+        listEl.innerHTML = `<div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-xl text-center text-body-md text-light-on-surface-variant">No orders match this status filter.</div>`;
+        return;
+      }
+      const stages = ['Accepted', 'Packed', 'Dispatched', 'Delivered'];
+      const stageMap = { Pending: 0, Accepted: 1, Packed: 2, Dispatched: 3, 'Out for Delivery': 3, Delivered: 4 };
+      listEl.innerHTML = orders.map((o) => {
+        const step = stageMap[o.status] || 0;
+        const safeNote = (o.trackingNote || '').replace(/"/g, '&quot;');
+        return `
+          <article class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+            <div class="flex flex-wrap items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <div class="flex items-center gap-gutter-sm flex-wrap">
+                  <span class="font-mono text-mono-sm text-light-primary font-semibold">${o.id}</span>
+                  <span class="inline-flex items-center px-gutter-sm py-0.5 rounded-full font-label text-label-sm ${getStatusBadgeClass(o.status)}">${o.status}</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant">${o.payment} · ${o.updatedAt || 'Just now'}</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface">${o.shopName}</h3>
+                <p class="text-body-md text-light-on-surface-variant tabular-nums">${o.summary}</p>
+              </div>
+              <span class="font-headline text-headline-md text-light-primary tabular-nums shrink-0">৳${Number(o.total).toLocaleString()}</span>
+            </div>
+
+            <!-- 4-Step Tracking Bar -->
+            <div class="grid grid-cols-4 gap-gutter-xs">
+              ${stages.map((st, idx) => `
+                <div class="flex flex-col gap-1">
+                  <div class="h-2 rounded-full ${idx < step ? 'bg-emerald-brand' : 'bg-light-surface-container'}"></div>
+                  <span class="font-label text-label-sm ${idx < step ? 'text-light-on-surface font-semibold' : 'text-light-on-surface-variant'}">${st}</span>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="rounded bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-[18px] text-light-primary shrink-0 mt-0.5" aria-hidden="true">local_shipping</span>
+              <p class="text-body-md text-light-on-surface">${o.trackingNote || 'No tracking note yet.'}</p>
+            </div>
+
+            <!-- Distributor Track Update Controls -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant">
+              <select id="track-status-${o.id}" aria-label="Tracking status for ${o.id}" class="md:col-span-3 min-h-10 px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant font-label text-label-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                ${['Pending', 'Accepted', 'Packed', 'Dispatched', 'Out for Delivery', 'Delivered'].map((s) => `<option value="${s}" ${o.status === s ? 'selected' : ''}>${s}</option>`).join('')}
+              </select>
+              <input id="track-note-${o.id}" type="text" value="${safeNote}" placeholder="Update location, rider, or delivery note..." aria-label="Tracking note for ${o.id}" class="md:col-span-6 min-h-10 px-gutter-md py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <button type="button" onclick="updateOrderTracking('${o.id}')" class="md:col-span-3 min-h-10 px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container inline-flex items-center justify-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">update</span>
+                <span>Update Track</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function updateOrderTracking(orderId) {
+      const orders = getOrders();
+      const idx = orders.findIndex((o) => o.id === orderId);
+      if (idx === -1) return;
+      const statusEl = document.getElementById('track-status-' + orderId);
+      const noteEl = document.getElementById('track-note-' + orderId);
+      if (statusEl) orders[idx].status = statusEl.value;
+      if (noteEl && noteEl.value.trim()) orders[idx].trackingNote = noteEl.value.trim();
+      orders[idx].updatedAt = 'Updated just now';
+      saveOrders(orders);
+      renderIncomingShopOrders();
+      renderOrdersTracking();
+      showToast(`Tracking updated for ${orderId} (${orders[idx].status})`);
+    }
+
+    function renderProducts() {
+      const sortMode = document.getElementById('productSort').value;
+      const list = [...productsData];
+      if (sortMode === 'size-asc') {
+        list.sort((a, b) => a.group.localeCompare(b.group) || a.weightGrams - b.weightGrams);
+      } else if (sortMode === 'price-asc') {
+        list.sort((a, b) => a.price - b.price);
+      } else if (sortMode === 'qty-asc') {
+        list.sort((a, b) => a.qty - b.qty);
+      }
+
+      document.getElementById('productsList').innerHTML = list.map((item) => {
+        const isLow = item.qty <= item.alertAt;
+        return `
+          <div class="p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <p class="font-title text-body-md font-bold text-light-on-surface">${item.name}</p>
+              <p class="font-headline text-title-lg font-bold text-light-primary tabular-nums">৳${item.price}</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+              <label class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-on-surface-variant">
+                <span>Alert ≤</span>
+                <input
+                  type="number"
+                  min="0"
+                  value="${item.alertAt}"
+                  aria-label="Low stock alert threshold for ${item.name}"
+                  onchange="updateAlertThreshold(${item.id}, this.value)"
+                  class="w-16 min-h-8 px-gutter-xs py-0.5 rounded bg-light-surface border border-light-outline-variant font-mono text-mono-sm text-light-on-surface text-center tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary"
+                />
+              </label>
+              <span class="font-label text-label-md tabular-nums ${isLow ? 'text-light-error' : 'text-light-on-surface-variant'}" data-design-text-token="label-md">${item.qty} ${item.unit}</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function showSection(section) {
+      ['home', 'products', 'shopkeepers', 'orders', 'pricing'].forEach((id) => {
+        const el = document.getElementById('section-' + id);
+        if (el) el.classList.toggle('hidden', id !== section);
+        if (el && id === section) el.classList.add('flex');
+      });
+      document.querySelectorAll('[data-nav-btn]').forEach((btn) => {
+        const active = btn.getAttribute('data-nav-btn') === section;
+        btn.classList.toggle('text-light-primary', active);
+        btn.classList.toggle('text-light-on-surface-variant', !active);
+      });
+      document.querySelectorAll('[data-sidebar-btn]').forEach((btn) => {
+        const active = btn.getAttribute('data-sidebar-btn') === section;
+        btn.classList.toggle('bg-light-secondary-container', active);
+        btn.classList.toggle('text-light-primary', active);
+        btn.classList.toggle('text-light-on-surface', !active);
+        btn.classList.toggle('hover:bg-light-surface-container-low', !active);
+      });
+      if (section === 'orders') renderOrdersTracking();
+    }
+
+    function toggleMobileMenu(force) {
+      const menu = document.getElementById('mobileDropdown');
+      const btn = document.getElementById('mobileMenuBtn');
+      const isOpen = typeof force === 'boolean' ? !force : !menu.classList.contains('hidden');
+      menu.classList.toggle('hidden', isOpen);
+      btn.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+    }
+
+    document.addEventListener('click', (e) => {
+      const menu = document.getElementById('mobileDropdown');
+      const btn = document.getElementById('mobileMenuBtn');
+      if (menu && btn && !menu.classList.contains('hidden') && !menu.contains(e.target) && !btn.contains(e.target)) {
+        toggleMobileMenu(false);
+      }
+    });
+
+    let currentLang = 'en';
+    const i18n = {
+      en: {
+        nav_home: 'Home', nav_products: 'Products', nav_shopkeepers: 'Shopkeepers', nav_orders: 'Orders',
+        nav_orders_tracking: 'Orders & Tracking', nav_pricing: 'Pricing', nav_contact: 'Contact',
+        nav_logout: 'Log Out', shopkeeper_view: 'Shopkeeper View', upgrade_title: 'Upgrade Your Plan',
+        orders_title: 'Incoming Shop Orders', analytics_title: 'Weekly Demand Analytics', footer_contact: 'Contact Support'
+      },
+      bn: {
+        nav_home: 'হোম', nav_products: 'পণ্যসমূহ', nav_shopkeepers: 'দোকানদার', nav_orders: 'অর্ডার',
+        nav_orders_tracking: 'অর্ডার ও ট্র্যাকিং', nav_pricing: 'প্যাকেজ ও মূল্য', nav_contact: 'যোগাযোগ',
+        nav_logout: 'লগ আউট', shopkeeper_view: 'দোকানদার ভিউ', upgrade_title: 'প্ল্যান আপগ্রেড করুন',
+        orders_title: 'আগত দোকানের অর্ডার', analytics_title: 'সাপ্তাহিক চাহিদা বিশ্লেষণ', footer_contact: 'যোগাযোগ ও সহায়তা'
+      }
+    };
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'bn' : 'en';
+      const labelText = currentLang === 'en' ? 'বাংলা' : 'EN';
+      document.getElementById('langLabel').textContent = labelText;
+      const dLabel = document.getElementById('desktopLangLabel');
+      if (dLabel) dLabel.textContent = labelText;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[currentLang][key]) el.textContent = i18n[currentLang][key];
+      });
+    }
+
+    function jumpToHomeSection(sectionId) {
+      showSection('home');
+      setTimeout(() => {
+        const target = document.getElementById(sectionId);
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 40);
+    }
+
+    function openContactModal() {
+      const m = document.getElementById('contactModal');
+      if (m) m.classList.remove('hidden');
+    }
+
+    function closeContactModal() {
+      const m = document.getElementById('contactModal');
+      if (m) m.classList.add('hidden');
+    }
+
+    function handleContactAction() {
+      if (window.innerWidth < 768) {
+        openContactModal();
+      } else {
+        const footer = document.getElementById('footer-contact');
+        if (footer) footer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('actionToast');
+      document.getElementById('actionToastText').textContent = message;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 2600);
+    }
+
+    function handleLogout() {
+      localStorage.removeItem('shongjog_auth');
+      window.location.href = '../welcome-login/WelcomeLogin.html?loggedout=1';
+    }
+
+    function handleOrderAction(orderId, action) {
+      const orders = getOrders();
+      const idx = orders.findIndex((o) => o.id === orderId);
+      if (idx === -1) return;
+      const shopName = orders[idx].shopName;
+      if (action === 'accept') {
+        orders[idx].status = 'Accepted';
+        orders[idx].trackingNote = `Order accepted by ${orders[idx].distributor}. Preparing items for packing.`;
+        orders[idx].updatedAt = 'Accepted just now';
+        showToast('Accepted order from ' + shopName + ' · Moved to Orders & Tracking');
+      } else {
+        orders[idx].status = 'Dispatched';
+        orders[idx].trackingNote = `Dispatched from ${orders[idx].distributor} hub. Delivery is on the way.`;
+        orders[idx].updatedAt = 'Dispatched just now';
+        showToast('Dispatched order to ' + shopName + ' · Moved to Orders & Tracking');
+      }
+      saveOrders(orders);
+      renderIncomingShopOrders();
+      renderOrdersTracking();
+    }
+
+    function filterShops(query) {
+      const q = query.trim().toLowerCase();
+      let visibleCount = 0;
+      document.querySelectorAll('[data-shop-card]').forEach((card) => {
+        const match = !q || (card.getAttribute('data-search') || '').includes(q);
+        card.classList.toggle('hidden', !match);
+        if (match) visibleCount++;
+      });
+      document.getElementById('noShopsFound').classList.toggle('hidden', visibleCount > 0);
+    }
+
+    const INITIAL_PRODUCTS_SNAPSHOT = productsData.map((p) => ({ ...p }));
+
+    function resetDistDemoAll(forceReset) {
+      const params = new URLSearchParams(window.location.search);
+      const pending = localStorage.getItem('shongjog_demo_pending') === '1';
+      if (!forceReset && params.get('demo') !== '1' && !pending) {
+        try { localStorage.setItem('shongjog_active_role', 'distributor'); } catch (e) {}
+        return false;
+      }
+      try {
+        Object.keys(localStorage).forEach((k) => {
+          if (k.startsWith('shongjog_')) localStorage.removeItem(k);
+        });
+        localStorage.setItem('shongjog_active_role', 'distributor');
+      } catch (e) {}
+
+      for (let i = 0; i < INITIAL_PRODUCTS_SNAPSHOT.length; i++) {
+        productsData[i] = { ...INITIAL_PRODUCTS_SNAPSHOT[i] };
+      }
+
+      const defaults = {
+        profName: 'Tariqul Islam',
+        profCompany: 'Rahman Enterprise',
+        profPhone: '+880 1711-000000',
+        profAddress: 'Plot 22, Industrial Area, Tejgaon, Dhaka-1208',
+        profEmail: 'rahman.enterprise@shongjog.com.bd'
+      };
+      Object.entries(defaults).forEach(([id, val]) => {
+        const inp = document.getElementById(id);
+        if (inp) inp.value = val;
+      });
+      ['profileAvatarPreview', 'headerProfileImg'].forEach((id) => {
+        const img = document.getElementById(id);
+        if (img) { img.removeAttribute('src'); img.classList.add('hidden'); }
+      });
+      ['profileAvatarIcon', 'headerProfileIcon'].forEach((id) => {
+        const ic = document.getElementById(id);
+        if (ic) ic.classList.remove('hidden');
+      });
+      const b = document.getElementById('distCartBadge');
+      if (b) b.textContent = '3';
+      if (window.history && window.history.replaceState && params.get('demo') === '1') {
+        window.history.replaceState({}, '', window.location.pathname);
+      }
+      return true;
+    }
+
+    resetDistDemoAll(false);
+
+    function updateDistCartBadge() {
+      const cart = JSON.parse(localStorage.getItem('shongjog_dist_cart') || 'null');
+      const b = document.getElementById('distCartBadge');
+      if (!b) return;
+      if (!cart) { b.textContent = '3'; return; }
+      b.textContent = Object.values(cart).reduce((s, g) => s + g.items.length, 0);
+    }
+
+    window.addEventListener('pageshow', (e) => {
+      if (resetDistDemoAll(false) || e.persisted) {
+        if (typeof renderProducts === 'function') renderProducts();
+        if (typeof renderFillUpAlerts === 'function') renderFillUpAlerts();
+        if (typeof renderIncomingShopOrders === 'function') renderIncomingShopOrders();
+        if (typeof renderOrdersTracking === 'function') renderOrdersTracking();
+        updateDistCartBadge();
+        if (typeof loadDistProfile === 'function') loadDistProfile();
+      }
+    });
+
+    renderProducts();
+    renderFillUpAlerts();
+    renderIncomingShopOrders();
+    renderOrdersTracking();
+    updateDistCartBadge();
+
+    function openProfileModal() {
+      document.getElementById('profileModal').classList.remove('hidden');
+    }
+    function closeProfileModal() {
+      document.getElementById('profileModal').classList.add('hidden');
+    }
+    function handleProfileImageUpload(e) {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const src = ev.target.result;
+        ['profileAvatarPreview', 'headerProfileImg'].forEach((id) => {
+          const img = document.getElementById(id);
+          if (img) { img.src = src; img.classList.remove('hidden'); }
+        });
+        ['profileAvatarIcon', 'headerProfileIcon'].forEach((id) => {
+          const ic = document.getElementById(id);
+          if (ic) ic.classList.add('hidden');
+        });
+        showToast('Profile photo updated');
+      };
+      reader.readAsDataURL(file);
+    }
+    function applyDistHomeBadge(company, address, name) {
+      const el = document.getElementById('distHomeBadgeText');
+      if (!el) return;
+      const cleanComp = (company || 'Rahman Enterprise').trim();
+      const cleanAddr = (address || 'Dhaka North').trim();
+      const cleanName = (name || 'Tariqul Islam').trim();
+      el.textContent = `${cleanComp} · ${cleanAddr} · ${cleanName}`;
+    }
+
+    function loadDistProfile() {
+      const saved = JSON.parse(localStorage.getItem('shongjog_dist_profile_v1') || 'null');
+      if (!saved) {
+        applyDistHomeBadge('Rahman Enterprise', 'Dhaka North', 'Tariqul Islam');
+        return;
+      }
+      if (saved.name && document.getElementById('profName')) document.getElementById('profName').value = saved.name;
+      if (saved.company && document.getElementById('profCompany')) document.getElementById('profCompany').value = saved.company;
+      if (saved.phone && document.getElementById('profPhone')) document.getElementById('profPhone').value = saved.phone;
+      if (saved.address && document.getElementById('profAddress')) document.getElementById('profAddress').value = saved.address;
+      if (saved.email && document.getElementById('profEmail')) document.getElementById('profEmail').value = saved.email;
+      applyDistHomeBadge(saved.company, saved.address, saved.name);
+    }
+
+    function saveProfile(e) {
+      e.preventDefault();
+      const profile = {
+        name: (document.getElementById('profName') || {}).value || 'Tariqul Islam',
+        company: (document.getElementById('profCompany') || {}).value || 'Rahman Enterprise',
+        phone: (document.getElementById('profPhone') || {}).value || '+880 1711-000000',
+        address: (document.getElementById('profAddress') || {}).value || 'Dhaka North',
+        email: (document.getElementById('profEmail') || {}).value || 'rahman.enterprise@shongjog.com.bd'
+      };
+      localStorage.setItem('shongjog_dist_profile_v1', JSON.stringify(profile));
+      applyDistHomeBadge(profile.company, profile.address, profile.name);
+      closeProfileModal();
+      showToast('Distributor profile saved');
+    }
+
+    loadDistProfile();
+  </script>
+
+  <!-- Profile Modal -->
+  <div id="profileModal" role="dialog" aria-modal="true" aria-labelledby="profileModalTitle" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-page-margin">
+    <div class="bg-light-surface border border-light-outline-variant rounded-lg shadow-xl max-w-md w-full p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+        <h2 id="profileModalTitle" class="font-headline text-headline-md text-light-on-surface">Distributor Profile</h2>
+        <button type="button" onclick="closeProfileModal()" aria-label="Close profile" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <form onsubmit="saveProfile(event)" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-16 h-16 rounded-full bg-light-secondary-container border-2 border-light-primary flex items-center justify-center overflow-hidden shrink-0">
+            <img id="profileAvatarPreview" src alt="Distributor Avatar" class="hidden w-full h-full object-cover">
+            <span id="profileAvatarIcon" class="material-symbols-outlined text-[30px] text-light-primary" aria-hidden="true">person</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="profileImageInput" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-md border border-light-outline-variant hover:bg-light-surface-variant cursor-pointer w-max">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">photo_camera</span>
+              <span>Upload Photo</span>
+            </label>
+            <input id="profileImageInput" type="file" accept="image/*" onchange="handleProfileImageUpload(event)" class="hidden">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Zone: Dhaka North</span>
+          </div>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="profName" class="font-label text-label-md text-light-on-surface">Full Name</label>
+          <input id="profName" type="text" value="Tariqul Islam" class="w-full min-h-10 px-gutter-md py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface">
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="profCompany" class="font-label text-label-md text-light-on-surface">Business Name</label>
+          <input id="profCompany" type="text" value="Rahman Enterprise" class="w-full min-h-10 px-gutter-md py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface">
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="profPhone" class="font-label text-label-md text-light-on-surface">Phone Number</label>
+          <input id="profPhone" type="tel" value="+880 1711-000000" class="w-full min-h-10 px-gutter-md py-gutter-xs rounded bg-light-surface border border-light-outline-variant font-mono text-mono-sm text-light-on-surface tabular-nums">
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="profAddress" class="font-label text-label-md text-light-on-surface">Address</label>
+          <input id="profAddress" type="text" value="Plot 22, Industrial Area, Tejgaon, Dhaka-1208" class="w-full min-h-10 px-gutter-md py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface">
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="profEmail" class="font-label text-label-md text-light-on-surface">Email</label>
+          <input id="profEmail" type="email" value="rahman.enterprise@shongjog.com.bd" class="w-full min-h-10 px-gutter-md py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface">
+        </div>
+        <button type="submit" class="w-full min-h-11 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">Save Profile</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Contact Support Modal (for Mobile/Android/iOS 3-Dots Menu) -->
+  <div id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-page-margin">
+    <div class="bg-light-surface border border-light-outline-variant rounded-lg shadow-xl max-w-sm w-full p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+        <h2 id="contactModalTitle" class="font-headline text-headline-md text-light-on-surface" data-i18n="footer_contact">Contact Support</h2>
+        <button type="button" onclick="closeContactModal()" aria-label="Close contact support" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <p class="text-body-md text-light-on-surface-variant">Need help with SHONGJOG? Reach our support team directly:</p>
+        <a href="tel:+8801711000000" class="flex items-center gap-gutter-sm p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface hover:border-light-primary tabular-nums">
+          <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">call</span>
+          <span>+880 1711-000000</span>
+        </a>
+        <a href="mailto:support@shongjog.com.bd" class="flex items-center gap-gutter-sm p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface hover:border-light-primary">
+          <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">mail</span>
+          <span>support@shongjog.com.bd</span>
+        </a>
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+          <a href="https://facebook.com/shongjog.bd" target="_blank" rel="noopener noreferrer" class="min-h-10 rounded bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant font-label text-label-md flex items-center justify-center gap-gutter-xs hover:bg-light-surface-variant">
+            <span>Facebook</span>
+          </a>
+          <a href="https://wa.me/8801711000000" target="_blank" rel="noopener noreferrer" class="min-h-10 rounded bg-light-primary text-light-on-primary font-label text-label-md flex items-center justify-center gap-gutter-xs hover:bg-light-primary-container">
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</body></html>
