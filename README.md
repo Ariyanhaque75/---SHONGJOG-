@@ -37,15 +37,6 @@ In Bangladesh, the daily goods (FMCG) supply chain relies on millions of neighbo
 
 ---
 
-## Submission Links (Round 1)
-
-- **Team Name:** `<!-- Add Your Team Name -->`
-- **Live Static Prototype:** `<!-- Add Your Vercel / Netlify / GitHub Pages URL -->`
-- **Lean Canvas / Pitch Deck (PDF):** `<!-- Add Public Google Drive PDF Link -->`
-- **3-Minute Video Pitch (YouTube):** `<!-- Add Public/Unlisted YouTube Link -->`
-
----
-
 ## Pages & Routes (Static Round 1 Prototype)
 
 | Screen | Light Mode | Dark Mode |
