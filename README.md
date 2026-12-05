@@ -32,8 +32,9 @@ In Bangladesh, the daily goods (FMCG) supply chain relies on millions of neighbo
 - **Competition:** [Aethermind 2026 — The National Innovation Challenge](https://aethermind.bracucc.org) (Hosted by BRAC University Computer Club — BUCC)
 - **Category:** **2.3 Daily Goods (FMCG) and Retail**
 - **UN Sustainable Development Goals (SDGs):**
+- - **SDG 12 — Target 12.3** *(Halve per capita global food waste and reduce food losses along production and supply chains)*: Helps shops and distributors detect near-expiry FMCG inventory early and clear stock before spoilage. (Main Target)
   - **SDG 8 — Target 8.3** *(Promote development-oriented policies and digital tools that support productive activities, entrepreneurship, and the formalization and growth of micro-, small-, and medium-sized enterprises)*: Equips neighborhood *Mudi Dokans* with digital stock, B2B ordering, and profit visibility without complex hardware.
-  - **SDG 12 — Target 12.3** *(Halve per capita global food waste and reduce food losses along production and supply chains)*: Helps shops and distributors detect near-expiry FMCG inventory early and clear stock before spoilage.
+  
 
 ---
 
@@ -56,16 +57,6 @@ Design system documentation: [docs/shongjog_design_system.md](./docs/shongjog_de
 
 ---
 
-## Planned Round 3 Architecture (Dec 11 – Dec 20 Build Phase)
-
-> *Note: None of the backend/AI components below exist in this repository prior to December 11, 2026 at 12:00 PM.*
-
-During the official 10-day Round 3 building window, the team plans to implement:
-- **Backend & Database:** REST/GraphQL APIs with persistent relational storage for shop inventories, distributor catalogs, batch expiry dates, and real-time order state transitions.
-- **Custom AI Engine (Beyond Prompt Wrappers):** Domain-specific expiry-risk scoring, demand forecasting per retail zone using historical order velocity, and OCR/barcode batch-date extraction on stock intake.
-
----
-
 ## Local Preview & Deployment
 
 ### Run Locally
@@ -83,9 +74,6 @@ Then open `http://localhost:3000` (for `serve`) or `http://localhost:8080` (for 
 
 ### Static Hosting
 - **Vercel** (`vercel.json` included): Import the repository with **Framework Preset: Other**, leave Build Command empty, Output Directory `.` (or run `npx vercel --prod`).
-- **Netlify** (`netlify.toml` included): Connect the repository or drag-and-drop into Netlify Drop (`publish = "."`).
-- **GitHub Pages** (`.nojekyll` included): Push to a public repository and enable **Settings → Pages → Deploy from a branch** (`main` / `/ (root)`).
-
 ---
 
 ## Tools, Libraries & AI Usage Disclosure (Section 7.2)
